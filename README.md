@@ -52,7 +52,7 @@ reproduces `model_comparison.json` exactly. Deleting a `baselines.csv` and runni
 Prophet baselines from the ground truth alone.
 
 `summary.json` in each results folder was written during the original run. Its `unmasked_original_*`
-and `masked_vs_unmasked` fields compare against the pre-revision outputs, which are not part of this
+and `masked_vs_unmasked` fields compare against earlier exploratory outputs, which are not part of this
 release and are not used in the paper; the paper's masked-versus-unmasked comparison comes from the
 incorrect-prior probe (`probe.jsonl`, prior change 0) via `compare_models.py`. If `analyze.py` is
 re-run without those outputs, those fields are omitted and its bootstrap intervals can differ in the

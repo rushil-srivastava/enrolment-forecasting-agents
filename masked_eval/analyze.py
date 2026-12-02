@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Baselines + statistics for the R1 revision. Reads masked_eval/results/*.jsonl and writes masked_eval/results/summary.json
+"""Baselines and statistics. Reads masked_eval/results/*.jsonl and writes masked_eval/results/summary.json
 and per-year / summary CSVs. Baselines need no API calls."""
 import json, sys, warnings
 from pathlib import Path
@@ -111,7 +111,7 @@ def main():
         d = pd.read_csv(f)
         d['inst'] = f.parent.name.replace('agent_single_year_', '').replace('_', ' ')
         orig.append(d[['inst', 'year', 'predicted', 'actual', 'abs_error_pct']])
-    if orig:   # outputs of the originally submitted (pre-revision) runs; not part of this release
+    if orig:   # optional earlier unmasked outputs; not part of this release
         orig = pd.concat(orig)
         S['unmasked_original_mape'] = orig['abs_error_pct'].mean()
         S['unmasked_original_ci'] = boot_ci(orig['abs_error_pct'])

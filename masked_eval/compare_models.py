@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Cross-model summary for the revision: Sonnet 5 vs Sonnet 5.5 (same corrected inputs).
+"""Cross-model summary: Sonnet 5 vs Sonnet 5.5 (identical inputs).
 Unmasked condition = probe stage with delta 0 (same sub-agent outputs, real name/year/headcount).
 Writes masked_eval/model_comparison.json and per_year_errors_models.csv."""
 import json, re, sys
@@ -34,7 +34,7 @@ def dm(e1, e2, h=1):
     return round(float(s), 2), round(float(2 * stats.t.sf(abs(s), df=n - 1)), 4)
 
 
-base = pd.read_csv(E / 'results_sonnet55_v3' / 'baselines.csv')   # baselines on the corrected THECB series
+base = pd.read_csv(E / 'results_sonnet55_v3' / 'baselines.csv')   # baselines on the THECB enrolment series
 out, per = {}, []
 for name, d in MODELS.items():
     m = load(d, 'main.jsonl')

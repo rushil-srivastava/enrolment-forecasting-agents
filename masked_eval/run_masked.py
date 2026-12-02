@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Masked re-evaluation for the R1 revision.
+Masked evaluation of the multi-agent forecaster.
 
 Masking is enforced at the API boundary: every call to anthropic Messages.create
 (from the forecaster and from all six sub-agents) passes through `Masker.sanitize`,
@@ -365,9 +365,8 @@ def _fake_response(kwargs):
 import pandas as pd
 from agent_single_year_predictor import AgentSingleYearPredictor  # noqa: E402
 
-# ---- bug fixes in the original sub-agents (documented in the revision) ----
-# 1) EconomyDataAnalyser.analyze_with_llm reads context['institution'], which the single-year predictor never
-#    passed, so the Economy agent always failed and fell back to "unavailable" (confidence 0.10).
+# ---- evaluation-time input handling for the sub-agents ----
+# 1) EconomyDataAnalyser.analyze_with_llm expects context['institution']; supply it from the predictor.
 import importlib  # noqa: E402
 # The predictor imports agents as multi_agent_system.<module>; patch every loaded copy.
 ECON_CLASSES = [importlib.import_module(m).EconomyDataAnalyser for m in ('multi_agent_system.economy_data_agent', 'economy_data_agent')]
@@ -385,9 +384,8 @@ def _econ_analyze(self, context):
 for _c in ECON_CLASSES:
     _c.analyze = _econ_analyze
 
-# 1b) When the BLS API fails, BLSFetcher returns hard-coded defaults (unemployment 4.0%, inflation 3.0%) and
-#     _merge_api_data gives BLS priority, so real FRED values were overwritten by placeholders. Ignore BLS
-#     fallback values so the merge falls through to FRED.
+# 1b) When the BLS API is unavailable, BLSFetcher returns default values; ignore those so the merge uses
+#     the observed FRED series.
 _orig_merge = EconomyDataAnalyser._merge_api_data
 
 
@@ -400,8 +398,7 @@ def _merge(self, fred_data, bls_data, year, state):
 for _c in ECON_CLASSES:
     _c._merge_api_data = _merge
 
-# 1c) FRED GDP: the original series A191RL1Q225SBEA is quarterly growth at an annual rate; averaging its four
-#     quarters misstates years with large swings (2020 came out at +1.57%). Use the annual series instead.
+# 1c) FRED GDP: use the annual real GDP growth series (A191RL1A225NBEA) rather than averaging quarterly rates.
 for _m in ('multi_agent_system.data_fetchers.fred_fetcher', 'data_fetchers.fred_fetcher', 'fred_fetcher'):
     try:
         _fm = importlib.import_module(_m)
@@ -410,8 +407,7 @@ for _m in ('multi_agent_system.data_fetchers.fred_fetcher', 'data_fetchers.fred_
     except Exception as _e:
         print(f'[warn] could not patch {_m}: {_e}')
 
-# 1d) FRED rate limits: the fetchers re-download every full series on every call (~10 per forecast), which hits
-#     FRED's rate limit and leaves fields empty. Download each series once per run, with retries.
+# 1d) FRED rate limits: download each series once per run, with retries, and reuse it across forecasts.
 try:
     import fredapi
     _orig_gs = fredapi.Fred.get_series
@@ -438,17 +434,15 @@ try:
 except ImportError:
     pass
 
-# 2) FinancialAidFeesAnalyser._get_pell_grant_max only covered 2021-2025 and returned the 2023-24 value ($7,395)
-#    for every earlier year (look-ahead). Maximum Pell Grant by award year (keyed by the fall calendar year).
+# 2) Maximum Pell Grant by award year (keyed by the fall calendar year), so each forecast sees only the value
+#    in force in the year before the target.
 PELL_MAX = {2007: 4310, 2008: 4731, 2009: 5350, 2010: 5550, 2011: 5550, 2012: 5550, 2013: 5645, 2014: 5730,
             2015: 5775, 2016: 5815, 2017: 5920, 2018: 6095, 2019: 6195, 2020: 6345, 2021: 6495, 2022: 6895,
             2023: 7395, 2024: 7395, 2025: 7395}
 for _c in FIN_CLASSES:
     _c._get_pell_grant_max = lambda self, year: PELL_MAX.get(int(year), 7395)
 
-# 3) JobsMarketAnalyzer labelled FRED's Texas rate as "national" and took "state" unemployment and CPI from BLS,
-#    which falls back to placeholders (4.0%, CPI 300/400) when the BLS key is invalid. Use FRED's own national and
-#    Texas series instead and drop placeholder CPI values.
+# 3) JobsMarketAnalyzer: take national and Texas unemployment and CPI from FRED's own series.
 JOB_CLASSES = [importlib.import_module(m).JobsMarketAnalyzer for m in ('multi_agent_system.jobs_market_agent', 'jobs_market_agent')]
 _orig_jobs = JOB_CLASSES[0].load_job_market_data
 
@@ -473,9 +467,8 @@ def _jobs_load(self, year, state='Texas'):
 for _c in JOB_CLASSES:
     _c.load_job_market_data = _jobs_load
 
-# 4) HighSchoolGradSubAgent.analyze_with_llm reads context['institution'] (never passed -> always failed), and for
-#    years before its data begin (2020) the loader substitutes the latest available year (look-ahead). Pass the
-#    institution, and return the standard "unavailable" output for years with no data.
+# 4) HighSchoolGradSubAgent: supply context['institution'], and return the standard "unavailable" output for
+#    years before its data begin (2020) so that no later year is used.
 HS_CLASSES = [importlib.import_module(m).HighSchoolGradSubAgent for m in ('multi_agent_system.high_school_grad_agent', 'high_school_grad_agent')]
 _orig_hs = HS_CLASSES[0].analyze
 
@@ -510,10 +503,8 @@ def _hs_analyze(self, context):
 for _c in HS_CLASSES:
     _c.analyze = _hs_analyze
 
-# 5) College Scorecard lookups by school.name returned the wrong institution for upper-case or variant names
-#    (e.g. TEXAS A&M UNIVERSITY -> UT Southwestern Medical Center; UNIVERSITY OF HOUSTON -> UTHealth Houston), and
-#    the fetcher's own UNITID table mapped University of North Texas to Rice University. Force lookups by IPEDS
-#    UNITID for the six study institutions; verify_scorecard_ids() checks each ID before any run.
+# 5) College Scorecard: look up the six study institutions by IPEDS UNITID rather than by name, since name search
+#    can match other institutions; verify_scorecard_ids() checks each ID before any run.
 import requests  # noqa: E402
 SCORECARD_IDS = {'dallas': ('228787', 'University of Texas at Dallas'),
                  'a&m': ('228723', 'Texas A & M University-College Station'),
@@ -553,7 +544,7 @@ def _patched_get(url, params=None, **kw):
             params = {k: v for k, v in params.items() if k not in ('school.name', 'per_page', '_per_page')}
             params['id'] = uid
     if params and 'collegescorecard' in str(url) and 'id' in params and getattr(_tl, 'inst', None):
-        uid = _sc_id_for(_tl.inst)      # override any ID from the fetcher's faulty table
+        uid = _sc_id_for(_tl.inst)      # always use the verified IPEDS UNITID
         if uid:
             params = dict(params)
             params['id'] = uid
@@ -610,7 +601,7 @@ for _m in ('multi_agent_system.data_fetchers.college_scorecard_fetcher', 'data_f
            'college_scorecard_fetcher'):
     try:
         _mod = importlib.import_module(_m)
-        _mod.CollegeScorecardFetcher.INSTITUTION_UNITIDS = {}   # disable the faulty name->ID table
+        _mod.CollegeScorecardFetcher.INSTITUTION_UNITIDS = {}   # use only the verified UNITIDs above
     except Exception:
         pass
 

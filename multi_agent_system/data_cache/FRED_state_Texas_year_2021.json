@@ -1,0 +1,17 @@
+{
+  "year": 2021,
+  "state": "Texas",
+  "source": "FRED API",
+  "gdp_growth": 6.3,
+  "unemployment_rate": 5.63,
+  "inflation_rate": 4.68,
+  "cpi_index": 270.97,
+  "student_loan_rate": null,
+  "raw_data": {
+    "gdp_growth": 6.3,
+    "unemployment_national": 5.35,
+    "unemployment_texas": 5.63,
+    "inflation_cpi": 270.97
+  },
+  "errors": null
+}

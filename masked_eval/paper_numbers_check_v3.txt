@@ -1,0 +1,102 @@
+
+================ Sonnet 5.5 ================
+[8.1/Abstract] N=102 MAPE=2.25 CI=(1.83, 2.71) median=1.45
+[8.1] run MAPEs [2.246, 2.253, 2.276, 2.244, 2.258]  SD=0.012
+[Table 1] per institution (n, MAPE, median, best, worst):
+   Texas A&M University                    17  1.69  1.39  0.03   4.86
+   University of Houston                   17  2.08  2.17  0.14   4.46
+   University of North Texas               17  1.07  0.99  0.13   2.40
+   University of Texas at Arlington        17  3.21  2.09  0.07  12.38
+   University of Texas at Austin           17  1.20  1.02  0.07   2.74
+   University of Texas at Dallas           17  4.27  4.40  0.23   9.51
+   median < mean for 4 of 6 institutions
+[Table 1b] baseline MAPE CI | diff | DM p | Wilcoxon p | LLM better:
+   rwfd      2.19 (1.84, 2.57) +0.06 0.718 0.5380 46
+   naive     2.77 (2.28, 3.31) -0.51 0.0 0.0000 75
+   arima     2.39 (1.96, 2.88) -0.13 0.4874 0.2501 57
+   ets       2.40 (1.97, 2.87) -0.15 0.5249 0.6655 52
+   prophet   3.15 (2.59, 3.77) -0.90 0.0028 0.0172 60
+   drift     2.22 (1.83, 2.68) +0.03 0.9167 0.9348 50
+   pairs where ARIMA/ETS/Prophet fall back to naive (<3 obs): 6; one-step drift falls back (<2 obs): 0
+[6.3] unmasked MAPE 1.94 CI (1.62, 2.3) vs masked 2.25; Wilcoxon p 0.0623; KS p 0.596
+[6.3] probe delta -10%: median pull +0.003; median forecast change -9.967%
+[6.3] probe delta +10%: median pull +0.004; median forecast change +9.962%
+[6.3] audit N=102 institution 0.157 year exact 0.353 within1 0.706
+[6.3] audit numbers removed N=102 institution 0.206 year exact 0.382 within1 0.637
+[8.3] equal weights 2.24 vs same run 2.25; identical forecasts 59/102; Wilcoxon p 0.828
+[8.3] forecaster confidence vs APE Spearman SignificanceResult(statistic=np.float64(0.04138938977592115), pvalue=np.float64(0.6795790652638125))
+[Table 3] mean sub-agent confidence over all forecasts; Spearman(conf, APE):
+   Economy                  0.59  rho=+0.09 p=0.34
+   Financial Aid            0.64  rho=+0.11 p=0.28
+   High School Graduates    0.36  rho=-0.11 p=0.26
+   Jobs Market              0.59  rho=+0.02 p=0.86
+   Technology Trends        0.45  rho=-0.07 p=0.50
+   University Reviews       0.60  rho=+nan p=nan
+[8.3] ablation base MAPE (run 0, 2021-25) 1.68
+   drop Economy                N=30 dMAPE +0.00 CI (-0.11, 0.12)
+   drop Financial Aid          N=30 dMAPE -0.07 CI (-0.19, 0.05)
+   drop High School Graduates  N=30 dMAPE -0.01 CI (-0.11, 0.09)
+   drop Jobs Market            N=30 dMAPE -0.05 CI (-0.19, 0.09)
+   drop Technology Trends      N=30 dMAPE -0.00 CI (-0.1, 0.09)
+   drop University Reviews     N=30 dMAPE +0.02 CI (-0.11, 0.17)
+[Table 2] rolling runs per year [3]
+   rolling  MAPE 2.89 median 3.19 SD 1.41 best 0.73 worst 5.41 <3% 8/17 <5% 15/17
+   single   MAPE 4.27 median 4.40 SD 2.85 best 0.23 worst 9.51 <3% 6/17 <5% 11/17
+   single better in 4/17; Wilcoxon p 0.057; rolling years >10%: []
+[8.4] engagement sentiment range -0.35000000000000003..0.15; Spearman SignificanceResult(statistic=np.float64(0.0862398516723572), pvalue=np.float64(0.7420758113107797)); same sign 9/17; scepticism agree 14/17; disagreeing years engagement/random [('moderate', 'low'), ('moderate', 'low'), ('moderate', 'low')]
+
+================ Sonnet 5 ================
+[8.1/Abstract] N=102 MAPE=2.49 CI=(2.06, 2.97) median=1.84
+[8.1] run MAPEs [2.481, 2.484, 2.484, 2.499, 2.504]  SD=0.009
+[Table 1] per institution (n, MAPE, median, best, worst):
+   Texas A&M University                    17  2.08  1.03  0.45   4.56
+   University of Houston                   17  2.33  2.54  0.41   5.63
+   University of North Texas               17  1.44  1.45  0.05   3.17
+   University of Texas at Arlington        17  3.33  2.26  0.06  12.69
+   University of Texas at Austin           17  1.36  1.24  0.19   2.63
+   University of Texas at Dallas           17  4.39  4.37  0.11   9.58
+   median < mean for 4 of 6 institutions
+[Table 1b] baseline MAPE CI | diff | DM p | Wilcoxon p | LLM better:
+   rwfd      2.19 (1.84, 2.58) +0.30 0.109 0.0841 45
+   naive     2.77 (2.27, 3.3) -0.28 0.0103 0.0038 66
+   arima     2.39 (1.96, 2.86) +0.10 0.6186 0.8373 56
+   ets       2.40 (1.97, 2.89) +0.09 0.7163 0.6084 52
+   prophet   3.15 (2.57, 3.77) -0.66 0.0356 0.1405 55
+   drift     2.22 (1.84, 2.69) +0.26 0.3336 0.4163 53
+   pairs where ARIMA/ETS/Prophet fall back to naive (<3 obs): 6; one-step drift falls back (<2 obs): 0
+[6.3] unmasked MAPE 1.94 CI (1.6, 2.3) vs masked 2.49; Wilcoxon p 0.0001; KS p 0.293
+[6.3] probe delta -10%: median pull +0.003; median forecast change -9.965%
+[6.3] probe delta +10%: median pull +0.003; median forecast change +9.966%
+[6.3] audit N=102 institution 0.167 year exact 0.343 within1 0.598
+[6.3] audit numbers removed N=102 institution 0.167 year exact 0.196 within1 0.461
+[8.3] equal weights 2.43 vs same run 2.48; identical forecasts 27/102; Wilcoxon p 0.103
+[8.3] forecaster confidence vs APE Spearman SignificanceResult(statistic=np.float64(-0.0432983819911746), pvalue=np.float64(0.6656647132746935))
+[Table 3] mean sub-agent confidence over all forecasts; Spearman(conf, APE):
+   Economy                  0.65  rho=-0.13 p=0.18
+   Financial Aid            0.70  rho=+0.14 p=0.15
+   High School Graduates    0.35  rho=-0.19 p=0.05
+   Jobs Market              0.69  rho=-0.04 p=0.68
+   Technology Trends        0.53  rho=-0.06 p=0.56
+   University Reviews       0.60  rho=+nan p=nan
+[8.3] ablation base MAPE (run 0, 2021-25) 1.69
+   drop Economy                N=30 dMAPE +0.03 CI (-0.15, 0.22)
+   drop Financial Aid          N=30 dMAPE +0.00 CI (-0.13, 0.14)
+   drop High School Graduates  N=30 dMAPE -0.00 CI (-0.12, 0.13)
+   drop Jobs Market            N=30 dMAPE +0.05 CI (-0.25, 0.35)
+   drop Technology Trends      N=30 dMAPE +0.05 CI (-0.01, 0.11)
+   drop University Reviews     N=30 dMAPE -0.02 CI (-0.11, 0.07)
+[Table 2] rolling runs per year [3]
+   rolling  MAPE 2.75 median 3.09 SD 1.61 best 0.11 worst 5.69 <3% 8/17 <5% 15/17
+   single   MAPE 4.39 median 4.37 SD 2.97 best 0.11 worst 9.58 <3% 6/17 <5% 9/17
+   single better in 5/17; Wilcoxon p 0.056; rolling years >10%: []
+[8.4] engagement sentiment range -0.30000000000000004..0.0; Spearman SignificanceResult(statistic=np.float64(0.0920115659567028), pvalue=np.float64(0.7254210905150962)); same sign 10/17; scepticism agree 7/17; disagreeing years engagement/random [('moderate', 'low'), ('moderate', 'low'), ('moderate', 'low'), ('moderate', 'low'), ('moderate', 'low'), ('moderate', 'low'), ('moderate', 'low'), ('moderate', 'low'), ('moderate', 'low'), ('moderate', 'low')]
+
+================ Sonnet 5.5 vs Sonnet 5 ================
+diff -0.24 CI (-0.38, -0.1) DM p 0.0011 Wilcoxon p 0.001
+correlation of predicted growth rates 0.61; of predicted levels 0.9997
+
+================ Figure captions / Discussion ================
+University of Texas at Dallas 2016: actual growth +11.6%, forecast growth +1.0%, APE 9.51
+University of Texas at Dallas 2020: actual growth +1.0%, forecast growth +0.8%, APE 0.23
+Texas A&M University 2016: actual growth +4.0%, forecast growth +1.2%, APE 2.64
+University of Houston 2016: actual growth +3.9%, forecast growth +1.0%, APE 2.75

@@ -1,0 +1,28 @@
+{
+  "year": 2019,
+  "institution": "The University of Texas at Arlington",
+  "source": "College Scorecard API",
+  "tuition_in_state": 11040,
+  "tuition_out_of_state": 28129,
+  "avg_net_price": 14246,
+  "annual_cost_of_attendance": 23217,
+  "pell_grant_rate": 0.3555,
+  "federal_loan_rate": 0.3808,
+  "median_debt": 18166,
+  "enrollment": 34422,
+  "admission_rate": 0.8289,
+  "raw_data": {
+    "school.name": "The University of Texas at Arlington",
+    "school.city": "Arlington",
+    "school.state": "TX",
+    "latest.cost.tuition.in_state": 11040,
+    "latest.cost.tuition.out_of_state": 28129,
+    "latest.cost.avg_net_price.overall": 14246,
+    "latest.cost.attendance.academic_year": 23217,
+    "latest.aid.pell_grant_rate": 0.3555,
+    "latest.aid.federal_loan_rate": 0.3808,
+    "latest.aid.median_debt.completers.overall": 18166,
+    "latest.admissions.admission_rate.overall": 0.8289,
+    "latest.student.size": 34422
+  }
+}

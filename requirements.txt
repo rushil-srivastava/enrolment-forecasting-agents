@@ -1,0 +1,11 @@
+anthropic>=0.40
+pandas>=2.0
+numpy>=1.24
+scipy>=1.10
+statsmodels>=0.14
+prophet>=1.1
+matplotlib>=3.7
+requests>=2.31
+python-dotenv>=1.0
+# only for rendering Figures 1-7 (masked_eval/paper_figures/make_diagrams.py)
+playwright>=1.40

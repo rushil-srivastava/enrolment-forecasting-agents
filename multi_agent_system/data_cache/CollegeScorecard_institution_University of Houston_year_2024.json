@@ -1,0 +1,28 @@
+{
+  "year": 2024,
+  "institution": "University of Houston",
+  "source": "College Scorecard API",
+  "tuition_in_state": 9717,
+  "tuition_out_of_state": 22427,
+  "avg_net_price": 11439,
+  "annual_cost_of_attendance": 23250,
+  "pell_grant_rate": 0.4666,
+  "federal_loan_rate": 0.3188,
+  "median_debt": 17250,
+  "enrollment": 38380,
+  "admission_rate": 0.7392,
+  "raw_data": {
+    "latest.cost.tuition.in_state": 9717,
+    "latest.cost.tuition.out_of_state": 22427,
+    "latest.cost.avg_net_price.overall": 11439,
+    "latest.cost.attendance.academic_year": 23250,
+    "latest.aid.pell_grant_rate": 0.4666,
+    "latest.aid.federal_loan_rate": 0.3188,
+    "latest.aid.median_debt.completers.overall": 17250,
+    "latest.admissions.admission_rate.overall": 0.7392,
+    "latest.student.size": 38380,
+    "school.name": "University of Houston",
+    "school.city": "Houston",
+    "school.state": "TX"
+  }
+}

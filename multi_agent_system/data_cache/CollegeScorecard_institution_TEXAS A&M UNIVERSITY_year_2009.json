@@ -1,0 +1,28 @@
+{
+  "year": 2009,
+  "institution": "Texas A&M University-College Station",
+  "source": "College Scorecard API",
+  "tuition_in_state": 8176,
+  "tuition_out_of_state": 22606,
+  "avg_net_price": 12530,
+  "annual_cost_of_attendance": 19841,
+  "pell_grant_rate": 0.1611,
+  "federal_loan_rate": 0.346,
+  "median_debt": 15181,
+  "enrollment": 38722,
+  "admission_rate": 0.6691,
+  "raw_data": {
+    "school.name": "Texas A&M University-College Station",
+    "school.city": "College Station",
+    "school.state": "TX",
+    "latest.cost.tuition.in_state": 8176,
+    "latest.cost.tuition.out_of_state": 22606,
+    "latest.cost.avg_net_price.overall": 12530,
+    "latest.cost.attendance.academic_year": 19841,
+    "latest.aid.pell_grant_rate": 0.1611,
+    "latest.aid.federal_loan_rate": 0.346,
+    "latest.aid.median_debt.completers.overall": 15181,
+    "latest.admissions.admission_rate.overall": 0.6691,
+    "latest.student.size": 38722
+  }
+}

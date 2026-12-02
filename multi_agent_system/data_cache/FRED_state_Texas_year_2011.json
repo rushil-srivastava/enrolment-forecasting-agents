@@ -1,0 +1,17 @@
+{
+  "year": 2011,
+  "state": "Texas",
+  "source": "FRED API",
+  "gdp_growth": 1.6,
+  "unemployment_rate": 8.03,
+  "inflation_rate": 3.14,
+  "cpi_index": 224.92,
+  "student_loan_rate": null,
+  "raw_data": {
+    "gdp_growth": 1.6,
+    "unemployment_national": 8.93,
+    "unemployment_texas": 8.03,
+    "inflation_cpi": 224.92
+  },
+  "errors": null
+}

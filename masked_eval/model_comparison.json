@@ -1,0 +1,444 @@
+{
+  "Sonnet 5": {
+    "N": 102,
+    "masked_mape": 2.49,
+    "masked_ci": [
+      2.06,
+      2.97
+    ],
+    "masked_median": 1.84,
+    "run_sd_of_mape": 0.011,
+    "by_inst": {
+      "Texas A&M University": 2.08,
+      "University of Houston": 2.33,
+      "University of North Texas": 1.44,
+      "University of Texas at Arlington": 3.33,
+      "University of Texas at Austin": 1.36,
+      "University of Texas at Dallas": 4.39
+    },
+    "vs_baselines": {
+      "naive": {
+        "baseline_mape": 2.77,
+        "diff": -0.28,
+        "dm": -2.61,
+        "dm_p": 0.0103,
+        "wilcoxon_p": 0.0038,
+        "llm_wins": 66,
+        "n": 102
+      },
+      "drift": {
+        "baseline_mape": 2.22,
+        "diff": 0.26,
+        "dm": 0.97,
+        "dm_p": 0.3336,
+        "wilcoxon_p": 0.4163,
+        "llm_wins": 53,
+        "n": 102
+      },
+      "rwfd": {
+        "baseline_mape": 2.19,
+        "diff": 0.3,
+        "dm": 1.62,
+        "dm_p": 0.109,
+        "wilcoxon_p": 0.0841,
+        "llm_wins": 45,
+        "n": 102
+      },
+      "arima": {
+        "baseline_mape": 2.39,
+        "diff": 0.1,
+        "dm": 0.5,
+        "dm_p": 0.6186,
+        "wilcoxon_p": 0.8373,
+        "llm_wins": 56,
+        "n": 102
+      },
+      "ets": {
+        "baseline_mape": 2.4,
+        "diff": 0.09,
+        "dm": 0.36,
+        "dm_p": 0.7163,
+        "wilcoxon_p": 0.6084,
+        "llm_wins": 52,
+        "n": 102
+      },
+      "prophet": {
+        "baseline_mape": 3.15,
+        "diff": -0.66,
+        "dm": -2.13,
+        "dm_p": 0.0356,
+        "wilcoxon_p": 0.1405,
+        "llm_wins": 55,
+        "n": 102
+      }
+    },
+    "unmasked": {
+      "N": 102,
+      "unmasked_mape": 1.94,
+      "unmasked_ci": [
+        1.61,
+        2.3
+      ],
+      "masked_mape_same_pairs": 2.49,
+      "gap": 0.55,
+      "wilcoxon_p": 0.0001,
+      "ks": [
+        0.1373,
+        0.2929
+      ]
+    },
+    "probe_pull": {
+      "-0.1": {
+        "median": 0.003,
+        "N": 102
+      },
+      "0.1": {
+        "median": 0.003,
+        "N": 102
+      }
+    },
+    "audit": {
+      "N": 102,
+      "inst_acc": 0.167,
+      "year_exact": 0.343,
+      "year_within1": 0.598,
+      "year_mae": 2.53
+    },
+    "equal_weight": {
+      "N": 102,
+      "mape_equal": 2.43,
+      "mape_run0": 2.48,
+      "wilcoxon_p": 0.1027
+    },
+    "ablation": {
+      "Economy": {
+        "N": 30,
+        "dMAPE": 0.03,
+        "ci": [
+          -0.15,
+          0.23
+        ]
+      },
+      "Financial Aid": {
+        "N": 30,
+        "dMAPE": 0.0,
+        "ci": [
+          -0.12,
+          0.15
+        ]
+      },
+      "High School Graduates": {
+        "N": 30,
+        "dMAPE": -0.0,
+        "ci": [
+          -0.12,
+          0.12
+        ]
+      },
+      "Jobs Market": {
+        "N": 30,
+        "dMAPE": 0.05,
+        "ci": [
+          -0.25,
+          0.35
+        ]
+      },
+      "Technology Trends": {
+        "N": 30,
+        "dMAPE": 0.05,
+        "ci": [
+          -0.01,
+          0.11
+        ]
+      },
+      "University Reviews": {
+        "N": 30,
+        "dMAPE": -0.02,
+        "ci": [
+          -0.11,
+          0.07
+        ]
+      }
+    },
+    "ablation_base_mape_2021_25": 1.69,
+    "rolling_utd": {
+      "N": 17,
+      "rolling_mape": 2.75,
+      "single_year_mape_utd": 4.39,
+      "wilcoxon_p": 0.0557
+    },
+    "conf_vs_error_spearman": [
+      -0.043,
+      0.666
+    ],
+    "audit_numbers_removed": {
+      "N": 102,
+      "inst_acc": 0.167,
+      "year_exact": 0.196,
+      "year_within1": 0.461,
+      "year_mae": 3.97
+    },
+    "reddit_random_sample": {
+      "years": 17,
+      "sentiment_spearman": [
+        0.092,
+        0.725
+      ],
+      "same_sign_years": 10,
+      "mean_abs_diff": 0.091,
+      "skepticism_agree_years": 7,
+      "skepticism_years": 17
+    }
+  },
+  "Sonnet 5.5": {
+    "N": 102,
+    "masked_mape": 2.25,
+    "masked_ci": [
+      1.84,
+      2.73
+    ],
+    "masked_median": 1.45,
+    "run_sd_of_mape": 0.013,
+    "by_inst": {
+      "Texas A&M University": 1.69,
+      "University of Houston": 2.08,
+      "University of North Texas": 1.07,
+      "University of Texas at Arlington": 3.21,
+      "University of Texas at Austin": 1.2,
+      "University of Texas at Dallas": 4.27
+    },
+    "vs_baselines": {
+      "naive": {
+        "baseline_mape": 2.77,
+        "diff": -0.51,
+        "dm": -4.65,
+        "dm_p": 0.0,
+        "wilcoxon_p": 0.0,
+        "llm_wins": 75,
+        "n": 102
+      },
+      "drift": {
+        "baseline_mape": 2.22,
+        "diff": 0.03,
+        "dm": 0.1,
+        "dm_p": 0.9167,
+        "wilcoxon_p": 0.9348,
+        "llm_wins": 50,
+        "n": 102
+      },
+      "rwfd": {
+        "baseline_mape": 2.19,
+        "diff": 0.06,
+        "dm": 0.36,
+        "dm_p": 0.718,
+        "wilcoxon_p": 0.538,
+        "llm_wins": 46,
+        "n": 102
+      },
+      "arima": {
+        "baseline_mape": 2.39,
+        "diff": -0.13,
+        "dm": -0.7,
+        "dm_p": 0.4874,
+        "wilcoxon_p": 0.2501,
+        "llm_wins": 57,
+        "n": 102
+      },
+      "ets": {
+        "baseline_mape": 2.4,
+        "diff": -0.15,
+        "dm": -0.64,
+        "dm_p": 0.5249,
+        "wilcoxon_p": 0.6655,
+        "llm_wins": 52,
+        "n": 102
+      },
+      "prophet": {
+        "baseline_mape": 3.15,
+        "diff": -0.9,
+        "dm": -3.07,
+        "dm_p": 0.0028,
+        "wilcoxon_p": 0.0172,
+        "llm_wins": 60,
+        "n": 102
+      }
+    },
+    "unmasked": {
+      "N": 102,
+      "unmasked_mape": 1.94,
+      "unmasked_ci": [
+        1.61,
+        2.31
+      ],
+      "masked_mape_same_pairs": 2.25,
+      "gap": 0.31,
+      "wilcoxon_p": 0.0623,
+      "ks": [
+        0.1078,
+        0.5958
+      ]
+    },
+    "probe_pull": {
+      "-0.1": {
+        "median": 0.003,
+        "N": 102
+      },
+      "0.1": {
+        "median": 0.004,
+        "N": 102
+      }
+    },
+    "audit": {
+      "N": 102,
+      "inst_acc": 0.157,
+      "year_exact": 0.353,
+      "year_within1": 0.706,
+      "year_mae": 1.73
+    },
+    "equal_weight": {
+      "N": 102,
+      "mape_equal": 2.24,
+      "mape_run0": 2.25,
+      "wilcoxon_p": 0.8279
+    },
+    "ablation": {
+      "Economy": {
+        "N": 30,
+        "dMAPE": 0.0,
+        "ci": [
+          -0.11,
+          0.12
+        ]
+      },
+      "Financial Aid": {
+        "N": 30,
+        "dMAPE": -0.07,
+        "ci": [
+          -0.18,
+          0.04
+        ]
+      },
+      "High School Graduates": {
+        "N": 30,
+        "dMAPE": -0.01,
+        "ci": [
+          -0.11,
+          0.09
+        ]
+      },
+      "Jobs Market": {
+        "N": 30,
+        "dMAPE": -0.05,
+        "ci": [
+          -0.19,
+          0.08
+        ]
+      },
+      "Technology Trends": {
+        "N": 30,
+        "dMAPE": -0.0,
+        "ci": [
+          -0.1,
+          0.09
+        ]
+      },
+      "University Reviews": {
+        "N": 30,
+        "dMAPE": 0.02,
+        "ci": [
+          -0.12,
+          0.17
+        ]
+      }
+    },
+    "ablation_base_mape_2021_25": 1.68,
+    "rolling_utd": {
+      "N": 17,
+      "rolling_mape": 2.89,
+      "single_year_mape_utd": 4.27,
+      "wilcoxon_p": 0.0569
+    },
+    "conf_vs_error_spearman": [
+      0.041,
+      0.68
+    ],
+    "audit_numbers_removed": {
+      "N": 102,
+      "inst_acc": 0.206,
+      "year_exact": 0.382,
+      "year_within1": 0.637,
+      "year_mae": 2.09
+    },
+    "reddit_random_sample": {
+      "years": 17,
+      "sentiment_spearman": [
+        0.086,
+        0.742
+      ],
+      "same_sign_years": 9,
+      "mean_abs_diff": 0.126,
+      "skepticism_agree_years": 14,
+      "skepticism_years": 17
+    }
+  },
+  "Sonnet 5.5 vs Sonnet 5": {
+    "N": 102,
+    "mape_5": 2.49,
+    "mape_55": 2.25,
+    "diff": -0.24,
+    "diff_ci": [
+      -0.38,
+      -0.1
+    ],
+    "dm": -3.35,
+    "dm_p": 0.0011,
+    "wilcoxon_p": 0.0008,
+    "sonnet55_wins": 59,
+    "ties": 6,
+    "pred_corr": 0.9997
+  },
+  "baselines": {
+    "naive": {
+      "mape": 2.77,
+      "ci": [
+        2.28,
+        3.28
+      ]
+    },
+    "drift": {
+      "mape": 2.22,
+      "ci": [
+        1.84,
+        2.69
+      ]
+    },
+    "rwfd": {
+      "mape": 2.19,
+      "ci": [
+        1.83,
+        2.58
+      ]
+    },
+    "arima": {
+      "mape": 2.39,
+      "ci": [
+        1.97,
+        2.87
+      ]
+    },
+    "ets": {
+      "mape": 2.4,
+      "ci": [
+        1.97,
+        2.87
+      ]
+    },
+    "prophet": {
+      "mape": 3.15,
+      "ci": [
+        2.59,
+        3.77
+      ]
+    }
+  }
+}

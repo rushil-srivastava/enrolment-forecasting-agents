@@ -1,0 +1,28 @@
+{
+  "year": 2015,
+  "institution": "The University of Texas at Dallas",
+  "source": "College Scorecard API",
+  "tuition_in_state": 10864,
+  "tuition_out_of_state": 26894,
+  "avg_net_price": 12940,
+  "annual_cost_of_attendance": 23133,
+  "pell_grant_rate": 0.3548,
+  "federal_loan_rate": 0.5022,
+  "median_debt": 18548,
+  "enrollment": 15559,
+  "admission_rate": 0.6148,
+  "raw_data": {
+    "school.name": "The University of Texas at Dallas",
+    "school.city": "Richardson",
+    "school.state": "TX",
+    "latest.cost.tuition.in_state": 10864,
+    "latest.cost.tuition.out_of_state": 26894,
+    "latest.cost.avg_net_price.overall": 12940,
+    "latest.cost.attendance.academic_year": 23133,
+    "latest.aid.pell_grant_rate": 0.3548,
+    "latest.aid.federal_loan_rate": 0.5022,
+    "latest.aid.median_debt.completers.overall": 18548,
+    "latest.admissions.admission_rate.overall": 0.6148,
+    "latest.student.size": 15559
+  }
+}

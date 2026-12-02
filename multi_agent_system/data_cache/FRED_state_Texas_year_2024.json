@@ -1,0 +1,17 @@
+{
+  "year": 2024,
+  "state": "Texas",
+  "source": "FRED API",
+  "gdp_growth": 3.0,
+  "unemployment_rate": 4.12,
+  "inflation_rate": 2.95,
+  "cpi_index": 313.7,
+  "student_loan_rate": null,
+  "raw_data": {
+    "gdp_growth": 3.0,
+    "unemployment_national": 4.03,
+    "unemployment_texas": 4.12,
+    "inflation_cpi": 313.7
+  },
+  "errors": null
+}

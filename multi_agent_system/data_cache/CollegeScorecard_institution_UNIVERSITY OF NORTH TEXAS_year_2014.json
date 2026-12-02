@@ -1,0 +1,28 @@
+{
+  "year": 2014,
+  "institution": "University of North Texas",
+  "source": "College Scorecard API",
+  "tuition_in_state": 9346,
+  "tuition_out_of_state": 18034,
+  "avg_net_price": 10856,
+  "annual_cost_of_attendance": 19405,
+  "pell_grant_rate": 0.3695,
+  "federal_loan_rate": 0.5265,
+  "median_debt": 19643.5,
+  "enrollment": 29758,
+  "admission_rate": 0.6538,
+  "raw_data": {
+    "school.name": "University of North Texas",
+    "school.city": "Denton",
+    "school.state": "TX",
+    "latest.cost.tuition.in_state": 9346,
+    "latest.cost.tuition.out_of_state": 18034,
+    "latest.cost.avg_net_price.overall": 10856,
+    "latest.cost.attendance.academic_year": 19405,
+    "latest.aid.pell_grant_rate": 0.3695,
+    "latest.aid.federal_loan_rate": 0.5265,
+    "latest.aid.median_debt.completers.overall": 19643.5,
+    "latest.admissions.admission_rate.overall": 0.6538,
+    "latest.student.size": 29758
+  }
+}

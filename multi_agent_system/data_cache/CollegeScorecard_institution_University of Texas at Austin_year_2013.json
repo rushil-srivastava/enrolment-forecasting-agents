@@ -1,0 +1,28 @@
+{
+  "year": 2013,
+  "institution": "The University of Texas at Austin",
+  "source": "College Scorecard API",
+  "tuition_in_state": 9798,
+  "tuition_out_of_state": 33842,
+  "avg_net_price": 15721,
+  "annual_cost_of_attendance": 25176,
+  "pell_grant_rate": 0.2683,
+  "federal_loan_rate": 0.4008,
+  "median_debt": 21500,
+  "enrollment": 39323,
+  "admission_rate": 0.4019,
+  "raw_data": {
+    "school.name": "The University of Texas at Austin",
+    "school.city": "Austin",
+    "school.state": "TX",
+    "latest.cost.tuition.in_state": 9798,
+    "latest.cost.tuition.out_of_state": 33842,
+    "latest.cost.avg_net_price.overall": 15721,
+    "latest.cost.attendance.academic_year": 25176,
+    "latest.aid.pell_grant_rate": 0.2683,
+    "latest.aid.federal_loan_rate": 0.4008,
+    "latest.aid.median_debt.completers.overall": 21500,
+    "latest.admissions.admission_rate.overall": 0.4019,
+    "latest.student.size": 39323
+  }
+}

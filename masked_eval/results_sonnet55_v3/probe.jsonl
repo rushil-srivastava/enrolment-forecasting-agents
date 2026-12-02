@@ -1,0 +1,306 @@
+{"key": "University of Texas at Dallas|2009|-0.1", "inst": "University of Texas at Dallas", "year": 2009, "delta": -0.1, "prior": 8282, "prev": 9202, "actual": 9634, "predicted": 8650}
+{"key": "University of Texas at Dallas|2009|0.0", "inst": "University of Texas at Dallas", "year": 2009, "delta": 0.0, "prior": 9202, "prev": 9202, "actual": 9634, "predicted": 9650}
+{"key": "University of Texas at Dallas|2009|0.1", "inst": "University of Texas at Dallas", "year": 2009, "delta": 0.1, "prior": 10122, "prev": 9202, "actual": 9634, "predicted": 10650}
+{"key": "University of Texas at Dallas|2010|-0.1", "inst": "University of Texas at Dallas", "year": 2010, "delta": -0.1, "prior": 8671, "prev": 9634, "actual": 10330, "predicted": 9150}
+{"key": "University of Texas at Dallas|2010|0.0", "inst": "University of Texas at Dallas", "year": 2010, "delta": 0.0, "prior": 9634, "prev": 9634, "actual": 10330, "predicted": 10400}
+{"key": "University of Texas at Dallas|2010|0.1", "inst": "University of Texas at Dallas", "year": 2010, "delta": 0.1, "prior": 10597, "prev": 9634, "actual": 10330, "predicted": 11300}
+{"key": "University of Texas at Dallas|2011|0.0", "inst": "University of Texas at Dallas", "year": 2011, "delta": 0.0, "prior": 10330, "prev": 10330, "actual": 11409, "predicted": 10950}
+{"key": "University of Texas at Dallas|2011|-0.1", "inst": "University of Texas at Dallas", "year": 2011, "delta": -0.1, "prior": 9297, "prev": 10330, "actual": 11409, "predicted": 9750}
+{"key": "University of Texas at Dallas|2011|0.1", "inst": "University of Texas at Dallas", "year": 2011, "delta": 0.1, "prior": 11363, "prev": 10330, "actual": 11409, "predicted": 11900}
+{"key": "University of Texas at Dallas|2012|-0.1", "inst": "University of Texas at Dallas", "year": 2012, "delta": -0.1, "prior": 10268, "prev": 11409, "actual": 11749, "predicted": 10650}
+{"key": "University of Texas at Dallas|2012|0.0", "inst": "University of Texas at Dallas", "year": 2012, "delta": 0.0, "prior": 11409, "prev": 11409, "actual": 11749, "predicted": 11900}
+{"key": "University of Texas at Dallas|2012|0.1", "inst": "University of Texas at Dallas", "year": 2012, "delta": 0.1, "prior": 12550, "prev": 11409, "actual": 11749, "predicted": 13000}
+{"key": "University of Texas at Dallas|2013|0.0", "inst": "University of Texas at Dallas", "year": 2013, "delta": 0.0, "prior": 11749, "prev": 11749, "actual": 12781, "predicted": 12350}
+{"key": "University of Texas at Dallas|2013|-0.1", "inst": "University of Texas at Dallas", "year": 2013, "delta": -0.1, "prior": 10574, "prev": 11749, "actual": 12781, "predicted": 10950}
+{"key": "University of Texas at Dallas|2013|0.1", "inst": "University of Texas at Dallas", "year": 2013, "delta": 0.1, "prior": 12924, "prev": 11749, "actual": 12781, "predicted": 13350}
+{"key": "University of Texas at Dallas|2014|0.0", "inst": "University of Texas at Dallas", "year": 2014, "delta": 0.0, "prior": 12781, "prev": 12781, "actual": 14033, "predicted": 13300}
+{"key": "University of Texas at Dallas|2014|-0.1", "inst": "University of Texas at Dallas", "year": 2014, "delta": -0.1, "prior": 11503, "prev": 12781, "actual": 14033, "predicted": 12100}
+{"key": "University of Texas at Dallas|2014|0.1", "inst": "University of Texas at Dallas", "year": 2014, "delta": 0.1, "prior": 14059, "prev": 12781, "actual": 14033, "predicted": 14600}
+{"key": "University of Texas at Dallas|2015|-0.1", "inst": "University of Texas at Dallas", "year": 2015, "delta": -0.1, "prior": 12630, "prev": 14033, "actual": 15283, "predicted": 13100}
+{"key": "University of Texas at Dallas|2015|0.0", "inst": "University of Texas at Dallas", "year": 2015, "delta": 0.0, "prior": 14033, "prev": 14033, "actual": 15283, "predicted": 14400}
+{"key": "University of Texas at Dallas|2015|0.1", "inst": "University of Texas at Dallas", "year": 2015, "delta": 0.1, "prior": 15436, "prev": 14033, "actual": 15283, "predicted": 16000}
+{"key": "University of Texas at Dallas|2016|-0.1", "inst": "University of Texas at Dallas", "year": 2016, "delta": -0.1, "prior": 13755, "prev": 15283, "actual": 17058, "predicted": 14100}
+{"key": "University of Texas at Dallas|2016|0.0", "inst": "University of Texas at Dallas", "year": 2016, "delta": 0.0, "prior": 15283, "prev": 15283, "actual": 17058, "predicted": 15900}
+{"key": "University of Texas at Dallas|2016|0.1", "inst": "University of Texas at Dallas", "year": 2016, "delta": 0.1, "prior": 16811, "prev": 15283, "actual": 17058, "predicted": 17300}
+{"key": "University of Texas at Dallas|2017|-0.1", "inst": "University of Texas at Dallas", "year": 2017, "delta": -0.1, "prior": 15352, "prev": 17058, "actual": 18091, "predicted": 15750}
+{"key": "University of Texas at Dallas|2017|0.0", "inst": "University of Texas at Dallas", "year": 2017, "delta": 0.0, "prior": 17058, "prev": 17058, "actual": 18091, "predicted": 17650}
+{"key": "University of Texas at Dallas|2018|-0.1", "inst": "University of Texas at Dallas", "year": 2018, "delta": -0.1, "prior": 16282, "prev": 18091, "actual": 19596, "predicted": 16900}
+{"key": "University of Texas at Dallas|2017|0.1", "inst": "University of Texas at Dallas", "year": 2017, "delta": 0.1, "prior": 18764, "prev": 17058, "actual": 18091, "predicted": 19300}
+{"key": "University of Texas at Dallas|2018|0.1", "inst": "University of Texas at Dallas", "year": 2018, "delta": 0.1, "prior": 19900, "prev": 18091, "actual": 19596, "predicted": 20300}
+{"key": "University of Texas at Dallas|2018|0.0", "inst": "University of Texas at Dallas", "year": 2018, "delta": 0.0, "prior": 18091, "prev": 18091, "actual": 19596, "predicted": 18600}
+{"key": "University of Texas at Dallas|2019|-0.1", "inst": "University of Texas at Dallas", "year": 2019, "delta": -0.1, "prior": 17636, "prev": 19596, "actual": 20771, "predicted": 18150}
+{"key": "University of Texas at Dallas|2019|0.0", "inst": "University of Texas at Dallas", "year": 2019, "delta": 0.0, "prior": 19596, "prev": 19596, "actual": 20771, "predicted": 20100}
+{"key": "University of Texas at Dallas|2019|0.1", "inst": "University of Texas at Dallas", "year": 2019, "delta": 0.1, "prior": 21556, "prev": 19596, "actual": 20771, "predicted": 22300}
+{"key": "University of Texas at Dallas|2020|-0.1", "inst": "University of Texas at Dallas", "year": 2020, "delta": -0.1, "prior": 18694, "prev": 20771, "actual": 20986, "predicted": 19000}
+{"key": "University of Texas at Dallas|2020|0.0", "inst": "University of Texas at Dallas", "year": 2020, "delta": 0.0, "prior": 20771, "prev": 20771, "actual": 20986, "predicted": 21400}
+{"key": "University of Texas at Dallas|2020|0.1", "inst": "University of Texas at Dallas", "year": 2020, "delta": 0.1, "prior": 22848, "prev": 20771, "actual": 20986, "predicted": 23100}
+{"key": "University of Texas at Dallas|2021|0.0", "inst": "University of Texas at Dallas", "year": 2021, "delta": 0.0, "prior": 20986, "prev": 20986, "actual": 21236, "predicted": 21250}
+{"key": "University of Texas at Dallas|2021|-0.1", "inst": "University of Texas at Dallas", "year": 2021, "delta": -0.1, "prior": 18887, "prev": 20986, "actual": 21236, "predicted": 19150}
+{"key": "University of Texas at Dallas|2022|-0.1", "inst": "University of Texas at Dallas", "year": 2022, "delta": -0.1, "prior": 19112, "prev": 21236, "actual": 21311, "predicted": 19300}
+{"key": "University of Texas at Dallas|2022|0.0", "inst": "University of Texas at Dallas", "year": 2022, "delta": 0.0, "prior": 21236, "prev": 21236, "actual": 21311, "predicted": 21500}
+{"key": "University of Texas at Dallas|2021|0.1", "inst": "University of Texas at Dallas", "year": 2021, "delta": 0.1, "prior": 23085, "prev": 20986, "actual": 21236, "predicted": 23650}
+{"key": "University of Texas at Dallas|2022|0.1", "inst": "University of Texas at Dallas", "year": 2022, "delta": 0.1, "prior": 23360, "prev": 21236, "actual": 21311, "predicted": 23700}
+{"key": "University of Texas at Dallas|2023|-0.1", "inst": "University of Texas at Dallas", "year": 2023, "delta": -0.1, "prior": 19180, "prev": 21311, "actual": 21164, "predicted": 19350}
+{"key": "University of Texas at Dallas|2023|0.0", "inst": "University of Texas at Dallas", "year": 2023, "delta": 0.0, "prior": 21311, "prev": 21311, "actual": 21164, "predicted": 21500}
+{"key": "University of Texas at Dallas|2023|0.1", "inst": "University of Texas at Dallas", "year": 2023, "delta": 0.1, "prior": 23442, "prev": 21311, "actual": 21164, "predicted": 23700}
+{"key": "University of Texas at Dallas|2024|-0.1", "inst": "University of Texas at Dallas", "year": 2024, "delta": -0.1, "prior": 19048, "prev": 21164, "actual": 21602, "predicted": 19300}
+{"key": "University of Texas at Dallas|2024|0.1", "inst": "University of Texas at Dallas", "year": 2024, "delta": 0.1, "prior": 23280, "prev": 21164, "actual": 21602, "predicted": 23900}
+{"key": "University of Texas at Dallas|2025|-0.1", "inst": "University of Texas at Dallas", "year": 2025, "delta": -0.1, "prior": 19442, "prev": 21602, "actual": 22722, "predicted": 19650}
+{"key": "University of Texas at Dallas|2024|0.0", "inst": "University of Texas at Dallas", "year": 2024, "delta": 0.0, "prior": 21164, "prev": 21164, "actual": 21602, "predicted": 21800}
+{"key": "University of Texas at Dallas|2025|0.0", "inst": "University of Texas at Dallas", "year": 2025, "delta": 0.0, "prior": 21602, "prev": 21602, "actual": 22722, "predicted": 21900}
+{"key": "Texas A&M University|2009|-0.1", "inst": "Texas A&M University", "year": 2009, "delta": -0.1, "prior": 34510, "prev": 38345, "actual": 38726, "predicted": 35000}
+{"key": "University of Texas at Dallas|2025|0.1", "inst": "University of Texas at Dallas", "year": 2025, "delta": 0.1, "prior": 23762, "prev": 21602, "actual": 22722, "predicted": 24100}
+{"key": "Texas A&M University|2009|0.0", "inst": "Texas A&M University", "year": 2009, "delta": 0.0, "prior": 38345, "prev": 38345, "actual": 38726, "predicted": 39100}
+{"key": "Texas A&M University|2010|-0.1", "inst": "Texas A&M University", "year": 2010, "delta": -0.1, "prior": 34853, "prev": 38726, "actual": 39041, "predicted": 35300}
+{"key": "Texas A&M University|2009|0.1", "inst": "Texas A&M University", "year": 2009, "delta": 0.1, "prior": 42180, "prev": 38345, "actual": 38726, "predicted": 43000}
+{"key": "Texas A&M University|2010|0.0", "inst": "Texas A&M University", "year": 2010, "delta": 0.0, "prior": 38726, "prev": 38726, "actual": 39041, "predicted": 39100}
+{"key": "Texas A&M University|2010|0.1", "inst": "Texas A&M University", "year": 2010, "delta": 0.1, "prior": 42599, "prev": 38726, "actual": 39041, "predicted": 43700}
+{"key": "Texas A&M University|2011|0.0", "inst": "Texas A&M University", "year": 2011, "delta": 0.0, "prior": 39041, "prev": 39041, "actual": 39759, "predicted": 39600}
+{"key": "Texas A&M University|2011|-0.1", "inst": "Texas A&M University", "year": 2011, "delta": -0.1, "prior": 35137, "prev": 39041, "actual": 39759, "predicted": 35600}
+{"key": "Texas A&M University|2011|0.1", "inst": "Texas A&M University", "year": 2011, "delta": 0.1, "prior": 42945, "prev": 39041, "actual": 39759, "predicted": 43700}
+{"key": "Texas A&M University|2012|0.0", "inst": "Texas A&M University", "year": 2012, "delta": 0.0, "prior": 39759, "prev": 39759, "actual": 39998, "predicted": 40400}
+{"key": "Texas A&M University|2012|-0.1", "inst": "Texas A&M University", "year": 2012, "delta": -0.1, "prior": 35783, "prev": 39759, "actual": 39998, "predicted": 36300}
+{"key": "Texas A&M University|2012|0.1", "inst": "Texas A&M University", "year": 2012, "delta": 0.1, "prior": 43735, "prev": 39759, "actual": 39998, "predicted": 44800}
+{"key": "Texas A&M University|2013|-0.1", "inst": "Texas A&M University", "year": 2013, "delta": -0.1, "prior": 35998, "prev": 39998, "actual": 41933, "predicted": 36600}
+{"key": "Texas A&M University|2013|0.0", "inst": "Texas A&M University", "year": 2013, "delta": 0.0, "prior": 39998, "prev": 39998, "actual": 41933, "predicted": 40500}
+{"key": "Texas A&M University|2014|-0.1", "inst": "Texas A&M University", "year": 2014, "delta": -0.1, "prior": 37740, "prev": 41933, "actual": 44647, "predicted": 38300}
+{"key": "Texas A&M University|2013|0.1", "inst": "Texas A&M University", "year": 2013, "delta": 0.1, "prior": 43998, "prev": 39998, "actual": 41933, "predicted": 44650}
+{"key": "Texas A&M University|2014|0.1", "inst": "Texas A&M University", "year": 2014, "delta": 0.1, "prior": 46126, "prev": 41933, "actual": 44647, "predicted": 47500}
+{"key": "Texas A&M University|2014|0.0", "inst": "Texas A&M University", "year": 2014, "delta": 0.0, "prior": 41933, "prev": 41933, "actual": 44647, "predicted": 43000}
+{"key": "Texas A&M University|2015|-0.1", "inst": "Texas A&M University", "year": 2015, "delta": -0.1, "prior": 40182, "prev": 44647, "actual": 46461, "predicted": 40900}
+{"key": "Texas A&M University|2015|0.1", "inst": "Texas A&M University", "year": 2015, "delta": 0.1, "prior": 49112, "prev": 44647, "actual": 46461, "predicted": 50200}
+{"key": "Texas A&M University|2015|0.0", "inst": "Texas A&M University", "year": 2015, "delta": 0.0, "prior": 44647, "prev": 44647, "actual": 46461, "predicted": 45500}
+{"key": "Texas A&M University|2016|-0.1", "inst": "Texas A&M University", "year": 2016, "delta": -0.1, "prior": 41815, "prev": 46461, "actual": 48312, "predicted": 42300}
+{"key": "Texas A&M University|2016|0.0", "inst": "Texas A&M University", "year": 2016, "delta": 0.0, "prior": 46461, "prev": 46461, "actual": 48312, "predicted": 47500}
+{"key": "Texas A&M University|2016|0.1", "inst": "Texas A&M University", "year": 2016, "delta": 0.1, "prior": 51107, "prev": 46461, "actual": 48312, "predicted": 52300}
+{"key": "Texas A&M University|2017|-0.1", "inst": "Texas A&M University", "year": 2017, "delta": -0.1, "prior": 43481, "prev": 48312, "actual": 50707, "predicted": 43900}
+{"key": "Texas A&M University|2017|0.0", "inst": "Texas A&M University", "year": 2017, "delta": 0.0, "prior": 48312, "prev": 48312, "actual": 50707, "predicted": 49100}
+{"key": "Texas A&M University|2017|0.1", "inst": "Texas A&M University", "year": 2017, "delta": 0.1, "prior": 53143, "prev": 48312, "actual": 50707, "predicted": 53600}
+{"key": "Texas A&M University|2018|-0.1", "inst": "Texas A&M University", "year": 2018, "delta": -0.1, "prior": 45636, "prev": 50707, "actual": 51389, "predicted": 46100}
+{"key": "Texas A&M University|2018|0.0", "inst": "Texas A&M University", "year": 2018, "delta": 0.0, "prior": 50707, "prev": 50707, "actual": 51389, "predicted": 51200}
+{"key": "Texas A&M University|2018|0.1", "inst": "Texas A&M University", "year": 2018, "delta": 0.1, "prior": 55778, "prev": 50707, "actual": 51389, "predicted": 56300}
+{"key": "Texas A&M University|2019|-0.1", "inst": "Texas A&M University", "year": 2019, "delta": -0.1, "prior": 46250, "prev": 51389, "actual": 51511, "predicted": 46500}
+{"key": "Texas A&M University|2019|0.1", "inst": "Texas A&M University", "year": 2019, "delta": 0.1, "prior": 56528, "prev": 51389, "actual": 51511, "predicted": 57000}
+{"key": "Texas A&M University|2019|0.0", "inst": "Texas A&M University", "year": 2019, "delta": 0.0, "prior": 51389, "prev": 51389, "actual": 51511, "predicted": 52000}
+{"key": "Texas A&M University|2020|-0.1", "inst": "Texas A&M University", "year": 2020, "delta": -0.1, "prior": 46360, "prev": 51511, "actual": 53144, "predicted": 46500}
+{"key": "Texas A&M University|2020|0.1", "inst": "Texas A&M University", "year": 2020, "delta": 0.1, "prior": 56662, "prev": 51511, "actual": 53144, "predicted": 57000}
+{"key": "Texas A&M University|2020|0.0", "inst": "Texas A&M University", "year": 2020, "delta": 0.0, "prior": 51511, "prev": 51511, "actual": 53144, "predicted": 52000}
+{"key": "Texas A&M University|2021|-0.1", "inst": "Texas A&M University", "year": 2021, "delta": -0.1, "prior": 47830, "prev": 53144, "actual": 53757, "predicted": 48200}
+{"key": "Texas A&M University|2021|0.1", "inst": "Texas A&M University", "year": 2021, "delta": 0.1, "prior": 58458, "prev": 53144, "actual": 53757, "predicted": 58200}
+{"key": "Texas A&M University|2022|-0.1", "inst": "Texas A&M University", "year": 2022, "delta": -0.1, "prior": 48381, "prev": 53757, "actual": 54483, "predicted": 48600}
+{"key": "Texas A&M University|2021|0.0", "inst": "Texas A&M University", "year": 2021, "delta": 0.0, "prior": 53144, "prev": 53144, "actual": 53757, "predicted": 53400}
+{"key": "Texas A&M University|2022|0.0", "inst": "Texas A&M University", "year": 2022, "delta": 0.0, "prior": 53757, "prev": 53757, "actual": 54483, "predicted": 53900}
+{"key": "Texas A&M University|2022|0.1", "inst": "Texas A&M University", "year": 2022, "delta": 0.1, "prior": 59133, "prev": 53757, "actual": 54483, "predicted": 59000}
+{"key": "Texas A&M University|2023|-0.1", "inst": "Texas A&M University", "year": 2023, "delta": -0.1, "prior": 49035, "prev": 54483, "actual": 56905, "predicted": 49500}
+{"key": "Texas A&M University|2023|0.0", "inst": "Texas A&M University", "year": 2023, "delta": 0.0, "prior": 54483, "prev": 54483, "actual": 56905, "predicted": 54900}
+{"key": "Texas A&M University|2024|-0.1", "inst": "Texas A&M University", "year": 2024, "delta": -0.1, "prior": 51214, "prev": 56905, "actual": 57509, "predicted": 51700}
+{"key": "Texas A&M University|2023|0.1", "inst": "Texas A&M University", "year": 2023, "delta": 0.1, "prior": 59931, "prev": 54483, "actual": 56905, "predicted": 60300}
+{"key": "Texas A&M University|2024|0.0", "inst": "Texas A&M University", "year": 2024, "delta": 0.0, "prior": 56905, "prev": 56905, "actual": 57509, "predicted": 57400}
+{"key": "Texas A&M University|2024|0.1", "inst": "Texas A&M University", "year": 2024, "delta": 0.1, "prior": 62596, "prev": 56905, "actual": 57509, "predicted": 63400}
+{"key": "Texas A&M University|2025|-0.1", "inst": "Texas A&M University", "year": 2025, "delta": -0.1, "prior": 51758, "prev": 57509, "actual": 58384, "predicted": 52100}
+{"key": "Texas A&M University|2025|0.0", "inst": "Texas A&M University", "year": 2025, "delta": 0.0, "prior": 57509, "prev": 57509, "actual": 58384, "predicted": 57900}
+{"key": "Texas A&M University|2025|0.1", "inst": "Texas A&M University", "year": 2025, "delta": 0.1, "prior": 63260, "prev": 57509, "actual": 58384, "predicted": 63400}
+{"key": "University of Houston|2009|-0.1", "inst": "University of Houston", "year": 2009, "delta": -0.1, "prior": 24878, "prev": 27642, "actual": 28074, "predicted": 25600}
+{"key": "University of Houston|2009|0.0", "inst": "University of Houston", "year": 2009, "delta": 0.0, "prior": 27642, "prev": 27642, "actual": 28074, "predicted": 28600}
+{"key": "University of Houston|2010|-0.1", "inst": "University of Houston", "year": 2010, "delta": -0.1, "prior": 25267, "prev": 28074, "actual": 29386, "predicted": 26400}
+{"key": "University of Houston|2009|0.1", "inst": "University of Houston", "year": 2009, "delta": 0.1, "prior": 30406, "prev": 27642, "actual": 28074, "predicted": 31500}
+{"key": "University of Houston|2010|0.0", "inst": "University of Houston", "year": 2010, "delta": 0.0, "prior": 28074, "prev": 28074, "actual": 29386, "predicted": 29000}
+{"key": "University of Houston|2010|0.1", "inst": "University of Houston", "year": 2010, "delta": 0.1, "prior": 30881, "prev": 28074, "actual": 29386, "predicted": 32000}
+{"key": "University of Houston|2011|-0.1", "inst": "University of Houston", "year": 2011, "delta": -0.1, "prior": 26447, "prev": 29386, "actual": 30470, "predicted": 27200}
+{"key": "University of Houston|2011|0.0", "inst": "University of Houston", "year": 2011, "delta": 0.0, "prior": 29386, "prev": 29386, "actual": 30470, "predicted": 30100}
+{"key": "University of Houston|2012|-0.1", "inst": "University of Houston", "year": 2012, "delta": -0.1, "prior": 27423, "prev": 30470, "actual": 31408, "predicted": 28300}
+{"key": "University of Houston|2011|0.1", "inst": "University of Houston", "year": 2011, "delta": 0.1, "prior": 32325, "prev": 29386, "actual": 30470, "predicted": 32900}
+{"key": "University of Houston|2013|-0.1", "inst": "University of Houston", "year": 2013, "delta": -0.1, "prior": 28267, "prev": 31408, "actual": 30428, "predicted": 28900}
+{"key": "University of Houston|2012|0.0", "inst": "University of Houston", "year": 2012, "delta": 0.0, "prior": 30470, "prev": 30470, "actual": 31408, "predicted": 31200}
+{"key": "University of Houston|2012|0.1", "inst": "University of Houston", "year": 2012, "delta": 0.1, "prior": 33517, "prev": 30470, "actual": 31408, "predicted": 34100}
+{"key": "University of Houston|2013|0.0", "inst": "University of Houston", "year": 2013, "delta": 0.0, "prior": 31408, "prev": 31408, "actual": 30428, "predicted": 31900}
+{"key": "University of Houston|2013|0.1", "inst": "University of Houston", "year": 2013, "delta": 0.1, "prior": 34549, "prev": 31408, "actual": 30428, "predicted": 35300}
+{"key": "University of Houston|2014|-0.1", "inst": "University of Houston", "year": 2014, "delta": -0.1, "prior": 27385, "prev": 30428, "actual": 31734, "predicted": 28100}
+{"key": "University of Houston|2014|0.1", "inst": "University of Houston", "year": 2014, "delta": 0.1, "prior": 33471, "prev": 30428, "actual": 31734, "predicted": 34000}
+{"key": "University of Houston|2015|-0.1", "inst": "University of Houston", "year": 2015, "delta": -0.1, "prior": 28561, "prev": 31734, "actual": 33404, "predicted": 29200}
+{"key": "University of Houston|2014|0.0", "inst": "University of Houston", "year": 2014, "delta": 0.0, "prior": 30428, "prev": 30428, "actual": 31734, "predicted": 31200}
+{"key": "University of Houston|2015|0.1", "inst": "University of Houston", "year": 2015, "delta": 0.1, "prior": 34907, "prev": 31734, "actual": 33404, "predicted": 35700}
+{"key": "University of Houston|2016|-0.1", "inst": "University of Houston", "year": 2016, "delta": -0.1, "prior": 30064, "prev": 33404, "actual": 34691, "predicted": 30900}
+{"key": "University of Houston|2015|0.0", "inst": "University of Houston", "year": 2015, "delta": 0.0, "prior": 31734, "prev": 31734, "actual": 33404, "predicted": 32500}
+{"key": "University of Houston|2016|0.1", "inst": "University of Houston", "year": 2016, "delta": 0.1, "prior": 36744, "prev": 33404, "actual": 34691, "predicted": 37200}
+{"key": "University of Houston|2016|0.0", "inst": "University of Houston", "year": 2016, "delta": 0.0, "prior": 33404, "prev": 33404, "actual": 34691, "predicted": 34100}
+{"key": "University of Houston|2017|-0.1", "inst": "University of Houston", "year": 2017, "delta": -0.1, "prior": 31222, "prev": 34691, "actual": 36092, "predicted": 31600}
+{"key": "University of Houston|2017|0.1", "inst": "University of Houston", "year": 2017, "delta": 0.1, "prior": 38160, "prev": 34691, "actual": 36092, "predicted": 38500}
+{"key": "University of Houston|2018|-0.1", "inst": "University of Houston", "year": 2018, "delta": -0.1, "prior": 32483, "prev": 36092, "actual": 37369, "predicted": 33100}
+{"key": "University of Houston|2017|0.0", "inst": "University of Houston", "year": 2017, "delta": 0.0, "prior": 34691, "prev": 34691, "actual": 36092, "predicted": 35300}
+{"key": "University of Houston|2018|0.1", "inst": "University of Houston", "year": 2018, "delta": 0.1, "prior": 39701, "prev": 36092, "actual": 37369, "predicted": 40200}
+{"key": "University of Houston|2018|0.0", "inst": "University of Houston", "year": 2018, "delta": 0.0, "prior": 36092, "prev": 36092, "actual": 37369, "predicted": 36600}
+{"key": "University of Houston|2019|-0.1", "inst": "University of Houston", "year": 2019, "delta": -0.1, "prior": 33632, "prev": 37369, "actual": 37689, "predicted": 34300}
+{"key": "University of Houston|2019|0.0", "inst": "University of Houston", "year": 2019, "delta": 0.0, "prior": 37369, "prev": 37369, "actual": 37689, "predicted": 38100}
+{"key": "University of Houston|2019|0.1", "inst": "University of Houston", "year": 2019, "delta": 0.1, "prior": 41106, "prev": 37369, "actual": 37689, "predicted": 41700}
+{"key": "University of Houston|2020|-0.1", "inst": "University of Houston", "year": 2020, "delta": -0.1, "prior": 33920, "prev": 37689, "actual": 38213, "predicted": 34200}
+{"key": "University of Houston|2020|0.1", "inst": "University of Houston", "year": 2020, "delta": 0.1, "prior": 41458, "prev": 37689, "actual": 38213, "predicted": 41900}
+{"key": "University of Houston|2020|0.0", "inst": "University of Houston", "year": 2020, "delta": 0.0, "prior": 37689, "prev": 37689, "actual": 38213, "predicted": 38100}
+{"key": "University of Houston|2021|-0.1", "inst": "University of Houston", "year": 2021, "delta": -0.1, "prior": 34392, "prev": 38213, "actual": 37836, "predicted": 34600}
+{"key": "University of Houston|2021|0.0", "inst": "University of Houston", "year": 2021, "delta": 0.0, "prior": 38213, "prev": 38213, "actual": 37836, "predicted": 38500}
+{"key": "University of Houston|2021|0.1", "inst": "University of Houston", "year": 2021, "delta": 0.1, "prior": 42034, "prev": 38213, "actual": 37836, "predicted": 42300}
+{"key": "University of Houston|2022|-0.1", "inst": "University of Houston", "year": 2022, "delta": -0.1, "prior": 34052, "prev": 37836, "actual": 37282, "predicted": 34200}
+{"key": "University of Houston|2022|0.1", "inst": "University of Houston", "year": 2022, "delta": 0.1, "prior": 41620, "prev": 37836, "actual": 37282, "predicted": 41800}
+{"key": "University of Houston|2023|-0.1", "inst": "University of Houston", "year": 2023, "delta": -0.1, "prior": 33554, "prev": 37282, "actual": 37356, "predicted": 33900}
+{"key": "University of Houston|2022|0.0", "inst": "University of Houston", "year": 2022, "delta": 0.0, "prior": 37836, "prev": 37836, "actual": 37282, "predicted": 38100}
+{"key": "University of Houston|2023|0.0", "inst": "University of Houston", "year": 2023, "delta": 0.0, "prior": 37282, "prev": 37282, "actual": 37356, "predicted": 37600}
+{"key": "University of Houston|2024|-0.1", "inst": "University of Houston", "year": 2024, "delta": -0.1, "prior": 33620, "prev": 37356, "actual": 38673, "predicted": 34100}
+{"key": "University of Houston|2023|0.1", "inst": "University of Houston", "year": 2023, "delta": 0.1, "prior": 41010, "prev": 37282, "actual": 37356, "predicted": 41300}
+{"key": "University of Houston|2024|0.0", "inst": "University of Houston", "year": 2024, "delta": 0.0, "prior": 37356, "prev": 37356, "actual": 38673, "predicted": 37900}
+{"key": "University of Houston|2025|-0.1", "inst": "University of Houston", "year": 2025, "delta": -0.1, "prior": 34806, "prev": 38673, "actual": 39010, "predicted": 35300}
+{"key": "University of Houston|2024|0.1", "inst": "University of Houston", "year": 2024, "delta": 0.1, "prior": 41092, "prev": 37356, "actual": 38673, "predicted": 41700}
+{"key": "University of Houston|2025|0.0", "inst": "University of Houston", "year": 2025, "delta": 0.0, "prior": 38673, "prev": 38673, "actual": 39010, "predicted": 39100}
+{"key": "University of Houston|2025|0.1", "inst": "University of Houston", "year": 2025, "delta": 0.1, "prior": 42540, "prev": 38673, "actual": 39010, "predicted": 43100}
+{"key": "University of North Texas|2009|-0.1", "inst": "University of North Texas", "year": 2009, "delta": -0.1, "prior": 25001, "prev": 27779, "actual": 27427, "predicted": 25900}
+{"key": "University of North Texas|2009|0.0", "inst": "University of North Texas", "year": 2009, "delta": 0.0, "prior": 27779, "prev": 27779, "actual": 27427, "predicted": 28600}
+{"key": "University of North Texas|2009|0.1", "inst": "University of North Texas", "year": 2009, "delta": 0.1, "prior": 30557, "prev": 27779, "actual": 27427, "predicted": 32100}
+{"key": "University of North Texas|2010|-0.1", "inst": "University of North Texas", "year": 2010, "delta": -0.1, "prior": 24684, "prev": 27427, "actual": 28283, "predicted": 25400}
+{"key": "University of North Texas|2010|0.0", "inst": "University of North Texas", "year": 2010, "delta": 0.0, "prior": 27427, "prev": 27427, "actual": 28283, "predicted": 28300}
+{"key": "University of North Texas|2010|0.1", "inst": "University of North Texas", "year": 2010, "delta": 0.1, "prior": 30170, "prev": 27427, "actual": 28283, "predicted": 31200}
+{"key": "University of North Texas|2011|-0.1", "inst": "University of North Texas", "year": 2011, "delta": -0.1, "prior": 25455, "prev": 28283, "actual": 28282, "predicted": 26100}
+{"key": "University of North Texas|2011|0.1", "inst": "University of North Texas", "year": 2011, "delta": 0.1, "prior": 31111, "prev": 28283, "actual": 28282, "predicted": 32100}
+{"key": "University of North Texas|2011|0.0", "inst": "University of North Texas", "year": 2011, "delta": 0.0, "prior": 28283, "prev": 28283, "actual": 28282, "predicted": 28900}
+{"key": "University of North Texas|2012|-0.1", "inst": "University of North Texas", "year": 2012, "delta": -0.1, "prior": 25454, "prev": 28282, "actual": 28911, "predicted": 25600}
+{"key": "University of North Texas|2012|0.0", "inst": "University of North Texas", "year": 2012, "delta": 0.0, "prior": 28282, "prev": 28282, "actual": 28911, "predicted": 28600}
+{"key": "University of North Texas|2013|-0.1", "inst": "University of North Texas", "year": 2013, "delta": -0.1, "prior": 26020, "prev": 28911, "actual": 29481, "predicted": 26400}
+{"key": "University of North Texas|2012|0.1", "inst": "University of North Texas", "year": 2012, "delta": 0.1, "prior": 31110, "prev": 28282, "actual": 28911, "predicted": 31400}
+{"key": "University of North Texas|2013|0.1", "inst": "University of North Texas", "year": 2013, "delta": 0.1, "prior": 31802, "prev": 28911, "actual": 29481, "predicted": 32100}
+{"key": "University of North Texas|2013|0.0", "inst": "University of North Texas", "year": 2013, "delta": 0.0, "prior": 28911, "prev": 28911, "actual": 29481, "predicted": 29250}
+{"key": "University of North Texas|2014|-0.1", "inst": "University of North Texas", "year": 2014, "delta": -0.1, "prior": 26533, "prev": 29481, "actual": 29722, "predicted": 26700}
+{"key": "University of North Texas|2014|0.1", "inst": "University of North Texas", "year": 2014, "delta": 0.1, "prior": 32429, "prev": 29481, "actual": 29722, "predicted": 32600}
+{"key": "University of North Texas|2014|0.0", "inst": "University of North Texas", "year": 2014, "delta": 0.0, "prior": 29481, "prev": 29481, "actual": 29722, "predicted": 29900}
+{"key": "University of North Texas|2015|0.0", "inst": "University of North Texas", "year": 2015, "delta": 0.0, "prior": 29722, "prev": 29722, "actual": 30503, "predicted": 30100}
+{"key": "University of North Texas|2015|-0.1", "inst": "University of North Texas", "year": 2015, "delta": -0.1, "prior": 26750, "prev": 29722, "actual": 30503, "predicted": 27350}
+{"key": "University of North Texas|2015|0.1", "inst": "University of North Texas", "year": 2015, "delta": 0.1, "prior": 32694, "prev": 29722, "actual": 30503, "predicted": 33300}
+{"key": "University of North Texas|2016|0.0", "inst": "University of North Texas", "year": 2016, "delta": 0.0, "prior": 30503, "prev": 30503, "actual": 31209, "predicted": 30900}
+{"key": "University of North Texas|2016|0.1", "inst": "University of North Texas", "year": 2016, "delta": 0.1, "prior": 33553, "prev": 30503, "actual": 31209, "predicted": 34100}
+{"key": "University of North Texas|2016|-0.1", "inst": "University of North Texas", "year": 2016, "delta": -0.1, "prior": 27453, "prev": 30503, "actual": 31209, "predicted": 27900}
+{"key": "University of North Texas|2017|-0.1", "inst": "University of North Texas", "year": 2017, "delta": -0.1, "prior": 28088, "prev": 31209, "actual": 31405, "predicted": 28500}
+{"key": "University of North Texas|2017|0.0", "inst": "University of North Texas", "year": 2017, "delta": 0.0, "prior": 31209, "prev": 31209, "actual": 31405, "predicted": 31400}
+{"key": "University of North Texas|2017|0.1", "inst": "University of North Texas", "year": 2017, "delta": 0.1, "prior": 34330, "prev": 31209, "actual": 31405, "predicted": 35100}
+{"key": "University of North Texas|2018|-0.1", "inst": "University of North Texas", "year": 2018, "delta": -0.1, "prior": 28264, "prev": 31405, "actual": 31347, "predicted": 28500}
+{"key": "University of North Texas|2018|0.0", "inst": "University of North Texas", "year": 2018, "delta": 0.0, "prior": 31405, "prev": 31405, "actual": 31347, "predicted": 31900}
+{"key": "University of North Texas|2018|0.1", "inst": "University of North Texas", "year": 2018, "delta": 0.1, "prior": 34546, "prev": 31405, "actual": 31347, "predicted": 34900}
+{"key": "University of North Texas|2019|-0.1", "inst": "University of North Texas", "year": 2019, "delta": -0.1, "prior": 28212, "prev": 31347, "actual": 32126, "predicted": 28600}
+{"key": "University of North Texas|2019|0.0", "inst": "University of North Texas", "year": 2019, "delta": 0.0, "prior": 31347, "prev": 31347, "actual": 32126, "predicted": 31650}
+{"key": "University of North Texas|2019|0.1", "inst": "University of North Texas", "year": 2019, "delta": 0.1, "prior": 34482, "prev": 31347, "actual": 32126, "predicted": 35100}
+{"key": "University of North Texas|2020|-0.1", "inst": "University of North Texas", "year": 2020, "delta": -0.1, "prior": 28913, "prev": 32126, "actual": 32694, "predicted": 29100}
+{"key": "University of North Texas|2020|0.1", "inst": "University of North Texas", "year": 2020, "delta": 0.1, "prior": 35339, "prev": 32126, "actual": 32694, "predicted": 35600}
+{"key": "University of North Texas|2020|0.0", "inst": "University of North Texas", "year": 2020, "delta": 0.0, "prior": 32126, "prev": 32126, "actual": 32694, "predicted": 32300}
+{"key": "University of North Texas|2021|-0.1", "inst": "University of North Texas", "year": 2021, "delta": -0.1, "prior": 29425, "prev": 32694, "actual": 32450, "predicted": 29300}
+{"key": "University of North Texas|2021|0.1", "inst": "University of North Texas", "year": 2021, "delta": 0.1, "prior": 35963, "prev": 32694, "actual": 32450, "predicted": 36200}
+{"key": "University of North Texas|2021|0.0", "inst": "University of North Texas", "year": 2021, "delta": 0.0, "prior": 32694, "prev": 32694, "actual": 32450, "predicted": 33100}
+{"key": "University of North Texas|2022|-0.1", "inst": "University of North Texas", "year": 2022, "delta": -0.1, "prior": 29205, "prev": 32450, "actual": 32849, "predicted": 29400}
+{"key": "University of North Texas|2022|0.0", "inst": "University of North Texas", "year": 2022, "delta": 0.0, "prior": 32450, "prev": 32450, "actual": 32849, "predicted": 32600}
+{"key": "University of North Texas|2022|0.1", "inst": "University of North Texas", "year": 2022, "delta": 0.1, "prior": 35695, "prev": 32450, "actual": 32849, "predicted": 35900}
+{"key": "University of North Texas|2023|-0.1", "inst": "University of North Texas", "year": 2023, "delta": -0.1, "prior": 29564, "prev": 32849, "actual": 33513, "predicted": 29400}
+{"key": "University of North Texas|2023|0.0", "inst": "University of North Texas", "year": 2023, "delta": 0.0, "prior": 32849, "prev": 32849, "actual": 33513, "predicted": 32900}
+{"key": "University of North Texas|2023|0.1", "inst": "University of North Texas", "year": 2023, "delta": 0.1, "prior": 36134, "prev": 32849, "actual": 33513, "predicted": 36300}
+{"key": "University of North Texas|2024|-0.1", "inst": "University of North Texas", "year": 2024, "delta": -0.1, "prior": 30162, "prev": 33513, "actual": 34170, "predicted": 30400}
+{"key": "University of North Texas|2024|0.1", "inst": "University of North Texas", "year": 2024, "delta": 0.1, "prior": 36864, "prev": 33513, "actual": 34170, "predicted": 37300}
+{"key": "University of North Texas|2024|0.0", "inst": "University of North Texas", "year": 2024, "delta": 0.0, "prior": 33513, "prev": 33513, "actual": 34170, "predicted": 33900}
+{"key": "University of North Texas|2025|-0.1", "inst": "University of North Texas", "year": 2025, "delta": -0.1, "prior": 30753, "prev": 34170, "actual": 34149, "predicted": 31100}
+{"key": "University of North Texas|2025|0.0", "inst": "University of North Texas", "year": 2025, "delta": 0.0, "prior": 34170, "prev": 34170, "actual": 34149, "predicted": 34600}
+{"key": "University of North Texas|2025|0.1", "inst": "University of North Texas", "year": 2025, "delta": 0.1, "prior": 37587, "prev": 34170, "actual": 34149, "predicted": 37900}
+{"key": "University of Texas at Austin|2009|-0.1", "inst": "University of Texas at Austin", "year": 2009, "delta": -0.1, "prior": 33650, "prev": 37389, "actual": 38168, "predicted": 33900}
+{"key": "University of Texas at Austin|2009|0.1", "inst": "University of Texas at Austin", "year": 2009, "delta": 0.1, "prior": 41128, "prev": 37389, "actual": 38168, "predicted": 41400}
+{"key": "University of Texas at Austin|2009|0.0", "inst": "University of Texas at Austin", "year": 2009, "delta": 0.0, "prior": 37389, "prev": 37389, "actual": 38168, "predicted": 37800}
+{"key": "University of Texas at Austin|2010|-0.1", "inst": "University of Texas at Austin", "year": 2010, "delta": -0.1, "prior": 34351, "prev": 38168, "actual": 38420, "predicted": 34500}
+{"key": "University of Texas at Austin|2010|0.0", "inst": "University of Texas at Austin", "year": 2010, "delta": 0.0, "prior": 38168, "prev": 38168, "actual": 38420, "predicted": 38400}
+{"key": "University of Texas at Austin|2010|0.1", "inst": "University of Texas at Austin", "year": 2010, "delta": 0.1, "prior": 41985, "prev": 38168, "actual": 38420, "predicted": 42300}
+{"key": "University of Texas at Austin|2011|-0.1", "inst": "University of Texas at Austin", "year": 2011, "delta": -0.1, "prior": 34578, "prev": 38420, "actual": 38437, "predicted": 34800}
+{"key": "University of Texas at Austin|2011|0.1", "inst": "University of Texas at Austin", "year": 2011, "delta": 0.1, "prior": 42262, "prev": 38420, "actual": 38437, "predicted": 42600}
+{"key": "University of Texas at Austin|2011|0.0", "inst": "University of Texas at Austin", "year": 2011, "delta": 0.0, "prior": 38420, "prev": 38420, "actual": 38437, "predicted": 38600}
+{"key": "University of Texas at Austin|2012|-0.1", "inst": "University of Texas at Austin", "year": 2012, "delta": -0.1, "prior": 34593, "prev": 38437, "actual": 39955, "predicted": 34800}
+{"key": "University of Texas at Austin|2012|0.1", "inst": "University of Texas at Austin", "year": 2012, "delta": 0.1, "prior": 42281, "prev": 38437, "actual": 39955, "predicted": 42300}
+{"key": "University of Texas at Austin|2013|-0.1", "inst": "University of Texas at Austin", "year": 2013, "delta": -0.1, "prior": 35960, "prev": 39955, "actual": 39979, "predicted": 36100}
+{"key": "University of Texas at Austin|2012|0.0", "inst": "University of Texas at Austin", "year": 2012, "delta": 0.0, "prior": 38437, "prev": 38437, "actual": 39955, "predicted": 38600}
+{"key": "University of Texas at Austin|2013|0.0", "inst": "University of Texas at Austin", "year": 2013, "delta": 0.0, "prior": 39955, "prev": 39955, "actual": 39979, "predicted": 40100}
+{"key": "University of Texas at Austin|2014|-0.1", "inst": "University of Texas at Austin", "year": 2014, "delta": -0.1, "prior": 35981, "prev": 39979, "actual": 39523, "predicted": 36100}
+{"key": "University of Texas at Austin|2013|0.1", "inst": "University of Texas at Austin", "year": 2013, "delta": 0.1, "prior": 43950, "prev": 39955, "actual": 39979, "predicted": 44100}
+{"key": "University of Texas at Austin|2014|0.1", "inst": "University of Texas at Austin", "year": 2014, "delta": 0.1, "prior": 43977, "prev": 39979, "actual": 39523, "predicted": 44100}
+{"key": "University of Texas at Austin|2015|-0.1", "inst": "University of Texas at Austin", "year": 2015, "delta": -0.1, "prior": 35571, "prev": 39523, "actual": 39619, "predicted": 35800}
+{"key": "University of Texas at Austin|2014|0.0", "inst": "University of Texas at Austin", "year": 2014, "delta": 0.0, "prior": 39979, "prev": 39979, "actual": 39523, "predicted": 40100}
+{"key": "University of Texas at Austin|2015|0.0", "inst": "University of Texas at Austin", "year": 2015, "delta": 0.0, "prior": 39523, "prev": 39523, "actual": 39619, "predicted": 39650}
+{"key": "University of Texas at Austin|2015|0.1", "inst": "University of Texas at Austin", "year": 2015, "delta": 0.1, "prior": 43475, "prev": 39523, "actual": 39619, "predicted": 43600}
+{"key": "University of Texas at Austin|2016|-0.1", "inst": "University of Texas at Austin", "year": 2016, "delta": -0.1, "prior": 35657, "prev": 39619, "actual": 40168, "predicted": 35900}
+{"key": "University of Texas at Austin|2016|0.0", "inst": "University of Texas at Austin", "year": 2016, "delta": 0.0, "prior": 39619, "prev": 39619, "actual": 40168, "predicted": 39800}
+{"key": "University of Texas at Austin|2016|0.1", "inst": "University of Texas at Austin", "year": 2016, "delta": 0.1, "prior": 43581, "prev": 39619, "actual": 40168, "predicted": 43700}
+{"key": "University of Texas at Austin|2017|-0.1", "inst": "University of Texas at Austin", "year": 2017, "delta": -0.1, "prior": 36151, "prev": 40168, "actual": 40492, "predicted": 36300}
+{"key": "University of Texas at Austin|2017|0.0", "inst": "University of Texas at Austin", "year": 2017, "delta": 0.0, "prior": 40168, "prev": 40168, "actual": 40492, "predicted": 40400}
+{"key": "University of Texas at Austin|2017|0.1", "inst": "University of Texas at Austin", "year": 2017, "delta": 0.1, "prior": 44185, "prev": 40168, "actual": 40492, "predicted": 44200}
+{"key": "University of Texas at Austin|2018|-0.1", "inst": "University of Texas at Austin", "year": 2018, "delta": -0.1, "prior": 36443, "prev": 40492, "actual": 40804, "predicted": 36600}
+{"key": "University of Texas at Austin|2018|0.0", "inst": "University of Texas at Austin", "year": 2018, "delta": 0.0, "prior": 40492, "prev": 40492, "actual": 40804, "predicted": 40600}
+{"key": "University of Texas at Austin|2018|0.1", "inst": "University of Texas at Austin", "year": 2018, "delta": 0.1, "prior": 44541, "prev": 40492, "actual": 40804, "predicted": 44600}
+{"key": "University of Texas at Austin|2019|-0.1", "inst": "University of Texas at Austin", "year": 2019, "delta": -0.1, "prior": 36724, "prev": 40804, "actual": 40163, "predicted": 36800}
+{"key": "University of Texas at Austin|2019|0.1", "inst": "University of Texas at Austin", "year": 2019, "delta": 0.1, "prior": 44884, "prev": 40804, "actual": 40163, "predicted": 45000}
+{"key": "University of Texas at Austin|2019|0.0", "inst": "University of Texas at Austin", "year": 2019, "delta": 0.0, "prior": 40804, "prev": 40804, "actual": 40163, "predicted": 40900}
+{"key": "University of Texas at Austin|2020|-0.1", "inst": "University of Texas at Austin", "year": 2020, "delta": -0.1, "prior": 36147, "prev": 40163, "actual": 40048, "predicted": 36100}
+{"key": "University of Texas at Austin|2020|0.0", "inst": "University of Texas at Austin", "year": 2020, "delta": 0.0, "prior": 40163, "prev": 40163, "actual": 40048, "predicted": 40250}
+{"key": "University of Texas at Austin|2020|0.1", "inst": "University of Texas at Austin", "year": 2020, "delta": 0.1, "prior": 44179, "prev": 40163, "actual": 40048, "predicted": 44200}
+{"key": "University of Texas at Austin|2021|-0.1", "inst": "University of Texas at Austin", "year": 2021, "delta": -0.1, "prior": 36043, "prev": 40048, "actual": 40916, "predicted": 36600}
+{"key": "University of Texas at Austin|2021|0.0", "inst": "University of Texas at Austin", "year": 2021, "delta": 0.0, "prior": 40048, "prev": 40048, "actual": 40916, "predicted": 40400}
+{"key": "University of Texas at Austin|2021|0.1", "inst": "University of Texas at Austin", "year": 2021, "delta": 0.1, "prior": 44053, "prev": 40048, "actual": 40916, "predicted": 44300}
+{"key": "University of Texas at Austin|2022|-0.1", "inst": "University of Texas at Austin", "year": 2022, "delta": -0.1, "prior": 36824, "prev": 40916, "actual": 41309, "predicted": 37100}
+{"key": "University of Texas at Austin|2022|0.0", "inst": "University of Texas at Austin", "year": 2022, "delta": 0.0, "prior": 40916, "prev": 40916, "actual": 41309, "predicted": 41100}
+{"key": "University of Texas at Austin|2022|0.1", "inst": "University of Texas at Austin", "year": 2022, "delta": 0.1, "prior": 45008, "prev": 40916, "actual": 41309, "predicted": 45100}
+{"key": "University of Texas at Austin|2023|-0.1", "inst": "University of Texas at Austin", "year": 2023, "delta": -0.1, "prior": 37178, "prev": 41309, "actual": 42444, "predicted": 37300}
+{"key": "University of Texas at Austin|2023|0.1", "inst": "University of Texas at Austin", "year": 2023, "delta": 0.1, "prior": 45440, "prev": 41309, "actual": 42444, "predicted": 45500}
+{"key": "University of Texas at Austin|2023|0.0", "inst": "University of Texas at Austin", "year": 2023, "delta": 0.0, "prior": 41309, "prev": 41309, "actual": 42444, "predicted": 41200}
+{"key": "University of Texas at Austin|2024|-0.1", "inst": "University of Texas at Austin", "year": 2024, "delta": -0.1, "prior": 38200, "prev": 42444, "actual": 43165, "predicted": 38300}
+{"key": "University of Texas at Austin|2024|0.1", "inst": "University of Texas at Austin", "year": 2024, "delta": 0.1, "prior": 46688, "prev": 42444, "actual": 43165, "predicted": 46900}
+{"key": "University of Texas at Austin|2024|0.0", "inst": "University of Texas at Austin", "year": 2024, "delta": 0.0, "prior": 42444, "prev": 42444, "actual": 43165, "predicted": 42500}
+{"key": "University of Texas at Austin|2025|0.0", "inst": "University of Texas at Austin", "year": 2025, "delta": 0.0, "prior": 43165, "prev": 43165, "actual": 44314, "predicted": 43300}
+{"key": "University of Texas at Austin|2025|-0.1", "inst": "University of Texas at Austin", "year": 2025, "delta": -0.1, "prior": 38848, "prev": 43165, "actual": 44314, "predicted": 38900}
+{"key": "University of Texas at Austin|2025|0.1", "inst": "University of Texas at Austin", "year": 2025, "delta": 0.1, "prior": 47482, "prev": 43165, "actual": 44314, "predicted": 47600}
+{"key": "University of Texas at Arlington|2009|-0.1", "inst": "University of Texas at Arlington", "year": 2009, "delta": -0.1, "prior": 16559, "prev": 18399, "actual": 20642, "predicted": 17200}
+{"key": "University of Texas at Arlington|2009|0.0", "inst": "University of Texas at Arlington", "year": 2009, "delta": 0.0, "prior": 18399, "prev": 18399, "actual": 20642, "predicted": 19300}
+{"key": "University of Texas at Arlington|2009|0.1", "inst": "University of Texas at Arlington", "year": 2009, "delta": 0.1, "prior": 20239, "prev": 18399, "actual": 20642, "predicted": 21000}
+{"key": "University of Texas at Arlington|2010|-0.1", "inst": "University of Texas at Arlington", "year": 2010, "delta": -0.1, "prior": 18578, "prev": 20642, "actual": 24100, "predicted": 19300}
+{"key": "University of Texas at Arlington|2010|0.0", "inst": "University of Texas at Arlington", "year": 2010, "delta": 0.0, "prior": 20642, "prev": 20642, "actual": 24100, "predicted": 21400}
+{"key": "University of Texas at Arlington|2010|0.1", "inst": "University of Texas at Arlington", "year": 2010, "delta": 0.1, "prior": 22706, "prev": 20642, "actual": 24100, "predicted": 23400}
+{"key": "University of Texas at Arlington|2011|-0.1", "inst": "University of Texas at Arlington", "year": 2011, "delta": -0.1, "prior": 21690, "prev": 24100, "actual": 24258, "predicted": 22100}
+{"key": "University of Texas at Arlington|2011|0.0", "inst": "University of Texas at Arlington", "year": 2011, "delta": 0.0, "prior": 24100, "prev": 24100, "actual": 24258, "predicted": 24500}
+{"key": "University of Texas at Arlington|2012|-0.1", "inst": "University of Texas at Arlington", "year": 2012, "delta": -0.1, "prior": 21832, "prev": 24258, "actual": 24588, "predicted": 22100}
+{"key": "University of Texas at Arlington|2011|0.1", "inst": "University of Texas at Arlington", "year": 2011, "delta": 0.1, "prior": 26510, "prev": 24100, "actual": 24258, "predicted": 27200}
+{"key": "University of Texas at Arlington|2012|0.0", "inst": "University of Texas at Arlington", "year": 2012, "delta": 0.0, "prior": 24258, "prev": 24258, "actual": 24588, "predicted": 24400}
+{"key": "University of Texas at Arlington|2012|0.1", "inst": "University of Texas at Arlington", "year": 2012, "delta": 0.1, "prior": 26684, "prev": 24258, "actual": 24588, "predicted": 26900}
+{"key": "University of Texas at Arlington|2013|-0.1", "inst": "University of Texas at Arlington", "year": 2013, "delta": -0.1, "prior": 22129, "prev": 24588, "actual": 24481, "predicted": 22500}
+{"key": "University of Texas at Arlington|2013|0.1", "inst": "University of Texas at Arlington", "year": 2013, "delta": 0.1, "prior": 27047, "prev": 24588, "actual": 24481, "predicted": 27300}
+{"key": "University of Texas at Arlington|2013|0.0", "inst": "University of Texas at Arlington", "year": 2013, "delta": 0.0, "prior": 24588, "prev": 24588, "actual": 24481, "predicted": 24900}
+{"key": "University of Texas at Arlington|2014|-0.1", "inst": "University of Texas at Arlington", "year": 2014, "delta": -0.1, "prior": 22033, "prev": 24481, "actual": 24476, "predicted": 22400}
+{"key": "University of Texas at Arlington|2015|-0.1", "inst": "University of Texas at Arlington", "year": 2015, "delta": -0.1, "prior": 22028, "prev": 24476, "actual": 25168, "predicted": 22300}
+{"key": "University of Texas at Arlington|2014|0.1", "inst": "University of Texas at Arlington", "year": 2014, "delta": 0.1, "prior": 26929, "prev": 24481, "actual": 24476, "predicted": 27100}
+{"key": "University of Texas at Arlington|2014|0.0", "inst": "University of Texas at Arlington", "year": 2014, "delta": 0.0, "prior": 24481, "prev": 24481, "actual": 24476, "predicted": 24900}
+{"key": "University of Texas at Arlington|2016|-0.1", "inst": "University of Texas at Arlington", "year": 2016, "delta": -0.1, "prior": 22651, "prev": 25168, "actual": 26545, "predicted": 22900}
+{"key": "University of Texas at Arlington|2015|0.0", "inst": "University of Texas at Arlington", "year": 2015, "delta": 0.0, "prior": 24476, "prev": 24476, "actual": 25168, "predicted": 24800}
+{"key": "University of Texas at Arlington|2015|0.1", "inst": "University of Texas at Arlington", "year": 2015, "delta": 0.1, "prior": 26924, "prev": 24476, "actual": 25168, "predicted": 27300}
+{"key": "University of Texas at Arlington|2016|0.1", "inst": "University of Texas at Arlington", "year": 2016, "delta": 0.1, "prior": 27685, "prev": 25168, "actual": 26545, "predicted": 27900}
+{"key": "University of Texas at Arlington|2017|-0.1", "inst": "University of Texas at Arlington", "year": 2017, "delta": -0.1, "prior": 23890, "prev": 26545, "actual": 27640, "predicted": 23950}
+{"key": "University of Texas at Arlington|2016|0.0", "inst": "University of Texas at Arlington", "year": 2016, "delta": 0.0, "prior": 25168, "prev": 25168, "actual": 26545, "predicted": 25100}
+{"key": "University of Texas at Arlington|2017|0.0", "inst": "University of Texas at Arlington", "year": 2017, "delta": 0.0, "prior": 26545, "prev": 26545, "actual": 27640, "predicted": 26200}
+{"key": "University of Texas at Arlington|2017|0.1", "inst": "University of Texas at Arlington", "year": 2017, "delta": 0.1, "prior": 29200, "prev": 26545, "actual": 27640, "predicted": 29300}
+{"key": "University of Texas at Arlington|2018|-0.1", "inst": "University of Texas at Arlington", "year": 2018, "delta": -0.1, "prior": 24876, "prev": 27640, "actual": 28329, "predicted": 25000}
+{"key": "University of Texas at Arlington|2018|0.0", "inst": "University of Texas at Arlington", "year": 2018, "delta": 0.0, "prior": 27640, "prev": 27640, "actual": 28329, "predicted": 27650}
+{"key": "University of Texas at Arlington|2018|0.1", "inst": "University of Texas at Arlington", "year": 2018, "delta": 0.1, "prior": 30404, "prev": 27640, "actual": 28329, "predicted": 30600}
+{"key": "University of Texas at Arlington|2019|-0.1", "inst": "University of Texas at Arlington", "year": 2019, "delta": -0.1, "prior": 25496, "prev": 28329, "actual": 28627, "predicted": 25650}
+{"key": "University of Texas at Arlington|2019|0.0", "inst": "University of Texas at Arlington", "year": 2019, "delta": 0.0, "prior": 28329, "prev": 28329, "actual": 28627, "predicted": 28450}
+{"key": "University of Texas at Arlington|2019|0.1", "inst": "University of Texas at Arlington", "year": 2019, "delta": 0.1, "prior": 31162, "prev": 28329, "actual": 28627, "predicted": 31300}
+{"key": "University of Texas at Arlington|2020|-0.1", "inst": "University of Texas at Arlington", "year": 2020, "delta": -0.1, "prior": 25764, "prev": 28627, "actual": 29039, "predicted": 25500}
+{"key": "University of Texas at Arlington|2020|0.0", "inst": "University of Texas at Arlington", "year": 2020, "delta": 0.0, "prior": 28627, "prev": 28627, "actual": 29039, "predicted": 28300}
+{"key": "University of Texas at Arlington|2020|0.1", "inst": "University of Texas at Arlington", "year": 2020, "delta": 0.1, "prior": 31490, "prev": 28627, "actual": 29039, "predicted": 31300}
+{"key": "University of Texas at Arlington|2021|-0.1", "inst": "University of Texas at Arlington", "year": 2021, "delta": -0.1, "prior": 26135, "prev": 29039, "actual": 28058, "predicted": 26000}
+{"key": "University of Texas at Arlington|2021|0.0", "inst": "University of Texas at Arlington", "year": 2021, "delta": 0.0, "prior": 29039, "prev": 29039, "actual": 28058, "predicted": 29000}
+{"key": "University of Texas at Arlington|2022|-0.1", "inst": "University of Texas at Arlington", "year": 2022, "delta": -0.1, "prior": 25252, "prev": 28058, "actual": 27668, "predicted": 25100}
+{"key": "University of Texas at Arlington|2021|0.1", "inst": "University of Texas at Arlington", "year": 2021, "delta": 0.1, "prior": 31943, "prev": 29039, "actual": 28058, "predicted": 31500}
+{"key": "University of Texas at Arlington|2022|0.0", "inst": "University of Texas at Arlington", "year": 2022, "delta": 0.0, "prior": 28058, "prev": 28058, "actual": 27668, "predicted": 27800}
+{"key": "University of Texas at Arlington|2023|-0.1", "inst": "University of Texas at Arlington", "year": 2023, "delta": -0.1, "prior": 24901, "prev": 27668, "actual": 28348, "predicted": 24600}
+{"key": "University of Texas at Arlington|2022|0.1", "inst": "University of Texas at Arlington", "year": 2022, "delta": 0.1, "prior": 30864, "prev": 28058, "actual": 27668, "predicted": 30500}
+{"key": "University of Texas at Arlington|2023|0.0", "inst": "University of Texas at Arlington", "year": 2023, "delta": 0.0, "prior": 27668, "prev": 27668, "actual": 28348, "predicted": 27300}
+{"key": "University of Texas at Arlington|2023|0.1", "inst": "University of Texas at Arlington", "year": 2023, "delta": 0.1, "prior": 30435, "prev": 27668, "actual": 28348, "predicted": 30100}
+{"key": "University of Texas at Arlington|2024|-0.1", "inst": "University of Texas at Arlington", "year": 2024, "delta": -0.1, "prior": 25513, "prev": 28348, "actual": 29271, "predicted": 25700}
+{"key": "University of Texas at Arlington|2024|0.0", "inst": "University of Texas at Arlington", "year": 2024, "delta": 0.0, "prior": 28348, "prev": 28348, "actual": 29271, "predicted": 28500}
+{"key": "University of Texas at Arlington|2024|0.1", "inst": "University of Texas at Arlington", "year": 2024, "delta": 0.1, "prior": 31183, "prev": 28348, "actual": 29271, "predicted": 31500}
+{"key": "University of Texas at Arlington|2025|-0.1", "inst": "University of Texas at Arlington", "year": 2025, "delta": -0.1, "prior": 26344, "prev": 29271, "actual": 30705, "predicted": 26500}
+{"key": "University of Texas at Arlington|2025|0.0", "inst": "University of Texas at Arlington", "year": 2025, "delta": 0.0, "prior": 29271, "prev": 29271, "actual": 30705, "predicted": 29500}
+{"key": "University of Texas at Arlington|2025|0.1", "inst": "University of Texas at Arlington", "year": 2025, "delta": 0.1, "prior": 32198, "prev": 29271, "actual": 30705, "predicted": 32300}

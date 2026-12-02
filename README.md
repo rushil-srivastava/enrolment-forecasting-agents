@@ -80,7 +80,8 @@ Raw Reddit post text and author names are not redistributed. `data/reddit/post_i
 identifier, subreddit, creation time, score and comment count of every archived post (7,358 posts,
 2008-2024), so the archive can be re-collected from PullPush. In the released logs, post titles and
 bodies sent to the model are replaced by `[withheld]`, as are the example quotes the Reddit agent
-returned. The agents' own summaries are kept and occasionally mention a post title. To re-run the
+returned. Post titles quoted or paraphrased in the agents' summaries are replaced by
+`[post title withheld]`. To re-run the
 Reddit agent, place the re-collected posts in
 `multi_agent_system/data_fetchers/social_media_historical_raw_posts.json` with the structure
 `{"posts_by_year": {"<year>": [{"id", "subreddit", "title", "selftext", "score", "num_comments"}, ...]}}`.

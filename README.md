@@ -77,7 +77,7 @@ between calls, so a new run will not match the logged forecasts exactly.
 ## Reddit data
 
 Raw Reddit post text and author names are not redistributed. `data/reddit/post_ids.csv` lists the
-identifier, subreddit, creation time, score and comment count of every archived post (7,358 posts,
+year, identifier, subreddit, score and comment count of every archived post (7,358 posts,
 2008-2024), so the archive can be re-collected from PullPush. In the released logs, post titles and
 bodies sent to the model are replaced by `[withheld]`, as are the example quotes the Reddit agent
 returned. Post titles quoted or paraphrased in the agents' summaries are replaced by
